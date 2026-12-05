@@ -38,18 +38,20 @@ header.top{padding:28px 0 4px}
 .brand .i{color:var(--iodo)}.brand .g{color:var(--gado)}
 h1.page{font-size:30px;line-height:1.15;margin:22px 0 6px;letter-spacing:-0.01em}
 .sub{margin:0;color:var(--muted);font-size:16px}
-.tools{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 0 10px;margin-top:10px;border-bottom:1px solid var(--line)}
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 0 10px;margin-top:10px}
+.chips-wrap{border-bottom:1px solid var(--line);padding-bottom:12px}
 .search{display:flex;gap:10px}
 .search input{flex:1;min-width:0;font:inherit;font-size:17px;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px}
 .search select{font:inherit;font-size:15px;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;max-width:42%}
 input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
-.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:10px 0 2px;margin:0 -18px;padding-left:18px;padding-right:18px}
-.chips::-webkit-scrollbar{display:none}
-.chip{flex:none;font:inherit;font-size:14px;font-weight:700;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:14px 0 4px}
+.chip{font:inherit;font-size:15px;font-weight:700;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:9px 14px;min-height:42px;cursor:pointer;white-space:nowrap;transition:border-color .15s}
+.chip:hover{border-color:var(--muted)}
+.chip.zero{opacity:.45}
 .chip .n{color:var(--muted);font-weight:400;margin-left:4px}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .chip[aria-pressed=true] .n{color:inherit;opacity:.75}
-h2.cat{font-size:15px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:30px 0 10px}
+h2.cat{scroll-margin-top:84px;font-size:15px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:30px 0 10px}
 h2.cat .n{font-weight:400;text-transform:none;letter-spacing:0}
 .list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
 .item{background:var(--surface);border:1.5px solid var(--line);border-left:5px solid var(--c,var(--line));border-radius:4px 12px 12px 4px;padding:14px 16px}
@@ -66,7 +68,8 @@ h2.cat .n{font-weight:400;text-transform:none;letter-spacing:0}
 footer{margin:40px 0 28px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
 footer p{margin:0 0 6px}
 mark{background:color-mix(in srgb,var(--iodo) 30%,transparent);color:inherit;border-radius:3px}
-@media (max-width:420px){.brand{font-size:38px}h1.page{font-size:26px}.search{flex-wrap:wrap}.search input{flex:1 1 100%}.search select{max-width:none;flex:1 1 100%}}
+@media (max-width:600px){.tools{position:static}}
+@media (max-width:420px){.chip{font-size:14px;padding:8px 12px}.brand{font-size:38px}h1.page{font-size:26px}.search{flex-wrap:wrap}.search input{flex:1 1 100%}.search select{max-width:none;flex:1 1 100%}}
 </style>
 </head>
 <body>
@@ -83,8 +86,8 @@ mark{background:color-mix(in srgb,var(--iodo) 30%,transparent);color:inherit;bor
       <input type="search" id="q" placeholder="Buscar: endometriose, ESGAR, LI-RADS…" aria-label="Buscar consensos">
       <select id="tipo" aria-label="Tipo"><option value="">Todos os tipos</option></select>
     </div>
-    <div class="chips" id="chips" role="group" aria-label="Categorias"></div>
   </div>
+  <div class="chips-wrap"><div class="chips" id="chips" role="group" aria-label="Categorias"></div></div>
   <div id="out" aria-live="polite"><p class="empty">Carregando…</p></div>
 
   <footer>
@@ -116,7 +119,7 @@ function render(){
   const cnt={};base.forEach(it=>cnt[it.categoria]=(cnt[it.categoria]||0)+1);
   const cats=DATA.categorias.filter(c=>DATA.itens.some(it=>it.categoria===c));
   $('chips').innerHTML=[['',`Todas`,base.length],...cats.map(c=>[c,c,cnt[c]||0])].map(([v,l,n])=>
-    `<button type="button" class="chip" data-c="${esc(v)}" aria-pressed="${v===cat}">${esc(l)}<span class="n">${n}</span></button>`).join('');
+    `<button type="button" class="chip${n?'':' zero'}" data-c="${esc(v)}" aria-pressed="${v===cat}">${esc(l)}<span class="n">${n}</span></button>`).join('');
   const vis=base.filter(it=>!cat||it.categoria===cat);
   if(!vis.length){$('out').innerHTML='<p class="empty">Nada encontrado. Tente outro termo ou outra categoria.</p>';return}
   let html='';
@@ -134,7 +137,7 @@ function render(){
 
 $('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;
   try{history.replaceState(null,'',cat?'#'+slug(cat):location.pathname)}catch(_){}
-  render();window.scrollTo({top:document.querySelector('.tools').offsetTop-1});});
+  render();});
 $('q').addEventListener('input',()=>{if(cat){cat='';try{history.replaceState(null,'',location.pathname)}catch(_){}}render();});
 window.addEventListener('hashchange',()=>{if(!DATA)return;const h=location.hash.slice(1);cat=DATA.categorias.find(c=>slug(c)===h)||'';render();});
 $('tipo').addEventListener('change',render);
