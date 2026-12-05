@@ -446,6 +446,19 @@
    "url": "https://doi.org/10.1007/s11547-026-02279-w",
    "resumo": "Modelo de pedido e de laudo estruturado com descritores consensuais: prolapso, dissinergia, retocele e inércia retal.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "acr-expert-panel-on-pediatric-imaging-hidrocefalia-e-disfunc",
+   "titulo": "ACR Appropriateness Criteria® Hydrocephalus-Child",
+   "sociedade": "ACR (Expert Panel on Pediatric Imaging)",
+   "revista": "J Am Coll Radiol",
+   "ano": 2026,
+   "tipo": "Diretriz",
+   "categoria": "Pediatria",
+   "tema": "Hidrocefalia e disfunção de derivação ventricular",
+   "url": "https://doi.org/10.1016/j.jacr.2026.03.007",
+   "resumo": "Na suspeita de disfunção de derivação, a RM (inclusive protocolos rápidos) é o método preferido para avaliar o calibre ventricular e o local da obstrução; a TC sem contraste fica para urgência ou quando a RM não é viável. Comparar com o exame basal.",
+   "adicionado": "2026-12-05"
   }
  ]
 }
