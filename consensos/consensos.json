@@ -123,6 +123,19 @@
    "adicionado": "2026-11-27"
   },
   {
+   "id": "acr-expert-panel-on-gastrointestinal-imaging-pancreatite-cro",
+   "titulo": "ACR Appropriateness Criteria® Chronic Pancreatitis",
+   "sociedade": "ACR (Expert Panel on Gastrointestinal Imaging)",
+   "revista": "J Am Coll Radiol",
+   "ano": 2026,
+   "tipo": "Diretriz",
+   "categoria": "Pâncreas e papila",
+   "tema": "Pancreatite crônica e agudização",
+   "url": "https://doi.org/10.1016/j.jacr.2025.12.014",
+   "resumo": "A RM com CPRM é o método mais sensível para alterações ductais e parenquimatosas precoces, e a CPRM com secretina ajuda nos casos leves. A TC fica para calcificações e para avaliar rápido a agudização.",
+   "adicionado": "2026-12-05"
+  },
+  {
    "id": "aga-neoplasias-ampulares-2026",
    "titulo": "AGA Clinical Practice Update on Management of Ampullary Neoplasms: Expert Review",
    "sociedade": "AGA",
@@ -355,6 +368,19 @@
    "url": "https://doi.org/10.1016/j.ijgc.2025.102747",
    "resumo": "Inclui recomendações de seguimento após quimiorradiação; RM pélvica é o método preferencial na suspeita de recidiva local.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "rsna-lesoes-anexiais-protocolo-de-rm-para-o-rads-mri-2026",
+   "titulo": "Optimizing the MRI Pelvis Protocol for O-RADS MRI",
+   "sociedade": "RSNA",
+   "revista": "RadioGraphics",
+   "ano": 2026,
+   "tipo": "Revisão",
+   "categoria": "Pelve feminina",
+   "tema": "Lesões anexiais – protocolo de RM para O-RADS MRI",
+   "url": "https://doi.org/10.1148/rg.250197",
+   "resumo": "O escore O-RADS MRI só vale com o protocolo mínimo: T2 multiplanar, difusão, fase e oposição de fase, T1 antes e depois do contraste, com aquisição dinâmica (DCE). A revisão traz dicas para otimizar cada sequência e evitar erros de interpretação.",
+   "adicionado": "2026-12-05"
   },
   {
    "id": "idea-group-endometriose-2025",
