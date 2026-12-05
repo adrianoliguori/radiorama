@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Consensos · radiorama</title>
+<meta name="description" content="Consensos, diretrizes e léxicos recentes de imagem, organizados por região, com o que muda no laudo e link para o artigo original.">
+<link rel="canonical" href="https://radiorama.netlify.app/consensos/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="radiorama">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Consensos e diretrizes em radiologia · radiorama">
+<meta property="og:description" content="Consensos, diretrizes e léxicos recentes de imagem, organizados por região, com o que muda no laudo e link para o artigo original.">
+<meta property="og:url" content="https://radiorama.netlify.app/consensos/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F3F6F8;--surface:#FFFFFF;--ink:#122536;--muted:#56697A;--line:#D6DFE6;
+  --iodo:#A8680A;--gado:#6A4FB3;--teal:#0B7285;--rose:#A33A5B;--ok:#2E7D4F;
+  --font:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0E1A24;--surface:#152532;--ink:#E6EEF3;--muted:#93A6B5;--line:#26394A;
+  --iodo:#E6A43A;--gado:#B3A0F2;--teal:#45B7C7;--rose:#EE8FAE;--ok:#6CC08B;}}
+:root[data-theme="dark"]{
+  --bg:#0E1A24;--surface:#152532;--ink:#E6EEF3;--muted:#93A6B5;--line:#26394A;
+  --iodo:#E6A43A;--gado:#B3A0F2;--teal:#45B7C7;--rose:#EE8FAE;--ok:#6CC08B;}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header.top{padding:28px 0 4px}
+.home{display:inline-block;font-size:14px;color:var(--muted);text-decoration:none;margin-bottom:14px}.home:hover{color:var(--ink)}
+.brand{font-size:44px;line-height:1;margin:0;letter-spacing:-0.02em;font-weight:700}
+.brand .i{color:var(--iodo)}.brand .g{color:var(--gado)}
+h1.page{font-size:30px;line-height:1.15;margin:22px 0 6px;letter-spacing:-0.01em}
+.sub{margin:0;color:var(--muted);font-size:16px}
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 0 10px;margin-top:10px;border-bottom:1px solid var(--line)}
+.search{display:flex;gap:10px}
+.search input{flex:1;min-width:0;font:inherit;font-size:17px;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px}
+.search select{font:inherit;font-size:15px;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;max-width:42%}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:10px 0 2px;margin:0 -18px;padding-left:18px;padding-right:18px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;font:inherit;font-size:14px;font-weight:700;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+.chip .n{color:var(--muted);font-weight:400;margin-left:4px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip[aria-pressed=true] .n{color:inherit;opacity:.75}
+h2.cat{font-size:15px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:30px 0 10px}
+h2.cat .n{font-weight:400;text-transform:none;letter-spacing:0}
+.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.item{background:var(--surface);border:1.5px solid var(--line);border-left:5px solid var(--c,var(--line));border-radius:4px 12px 12px 4px;padding:14px 16px}
+.item h3{margin:0;font-size:18px;line-height:1.3}
+.item h3 a{color:inherit;text-decoration:none}
+.item h3 a:hover{text-decoration:underline}
+.item h3 a::after{content:" ↗";color:var(--muted);font-weight:400;font-size:15px}
+.meta{margin:4px 0 8px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent)}
+.tema{font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;border:1px solid var(--line);color:var(--ink)}
+.novo{font-size:12px;font-weight:700;color:var(--ok)}
+.item p{margin:0;font-size:16px}
+.empty{color:var(--muted);padding:28px 0}
+footer{margin:40px 0 28px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+footer p{margin:0 0 6px}
+mark{background:color-mix(in srgb,var(--iodo) 30%,transparent);color:inherit;border-radius:3px}
+@media (max-width:420px){.brand{font-size:38px}h1.page{font-size:26px}.search{flex-wrap:wrap}.search input{flex:1 1 100%}.search select{max-width:none;flex:1 1 100%}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="home" href="/">← todas as ferramentas</a>
+  <div class="brand" aria-label="radiorama">radi<span class="i">o</span>ram<span class="g">a</span></div>
+  <h1 class="page">Consensos e diretrizes</h1>
+  <p class="sub" id="sub">Consensos, diretrizes e léxicos recentes de imagem, com o que muda no laudo.</p>
+</div></header>
+
+<main class="wrap">
+  <div class="tools">
+    <div class="search">
+      <input type="search" id="q" placeholder="Buscar: endometriose, ESGAR, LI-RADS…" aria-label="Buscar consensos">
+      <select id="tipo" aria-label="Tipo"><option value="">Todos os tipos</option></select>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Categorias"></div>
+  </div>
+  <div id="out" aria-live="polite"><p class="empty">Carregando…</p></div>
+
+  <footer>
+    <p><b>Uso educacional e de apoio.</b> Referências reunidas durante o preparo de laudos; resumos curtos, que não substituem a leitura do artigo original.</p>
+    <p>Criado por Dr. Adriano Liguori</p>
+  </footer>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+const COR={"Consenso":"var(--gado)","Diretriz":"var(--teal)","Recomendações":"var(--iodo)","Léxico/RADS":"var(--rose)","Revisão":"var(--muted)","Estudo":"var(--muted)"};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+let DATA=null,cat='';
+
+function hi(txt,q){
+  const t=esc(txt);if(!q)return t;
+  const n=norm(txt),i=n.indexOf(q);if(i<0)return t;
+  // destaca a primeira ocorrência (mesmo comprimento após normalizar)
+  return esc(txt.slice(0,i))+'<mark>'+esc(txt.slice(i,i+q.length))+'</mark>'+esc(txt.slice(i+q.length));
+}
+function recente(d){const t=Date.parse(d);return t&&(Date.now()-t)<14*864e5}
+
+function render(){
+  const q=norm($('q').value.trim()),tp=$('tipo').value;
+  const base=DATA.itens.filter(it=>(!tp||it.tipo===tp)&&(!q||norm([it.titulo,it.sociedade,it.revista,it.ano,it.tema,it.resumo,it.categoria,it.tipo].join(' ')).includes(q)));
+  // chips com contagem considerando busca e tipo
+  const cnt={};base.forEach(it=>cnt[it.categoria]=(cnt[it.categoria]||0)+1);
+  const cats=DATA.categorias.filter(c=>DATA.itens.some(it=>it.categoria===c));
+  $('chips').innerHTML=[['',`Todas`,base.length],...cats.map(c=>[c,c,cnt[c]||0])].map(([v,l,n])=>
+    `<button type="button" class="chip" data-c="${esc(v)}" aria-pressed="${v===cat}">${esc(l)}<span class="n">${n}</span></button>`).join('');
+  const vis=base.filter(it=>!cat||it.categoria===cat);
+  if(!vis.length){$('out').innerHTML='<p class="empty">Nada encontrado. Tente outro termo ou outra categoria.</p>';return}
+  let html='';
+  for(const c of DATA.categorias){
+    const g=vis.filter(it=>it.categoria===c);if(!g.length)continue;
+    html+=`<h2 class="cat" id="${slug(c)}">${esc(c)} <span class="n">· ${g.length}</span></h2><ul class="list">`+g.map(it=>`
+      <li class="item" style="--c:${COR[it.tipo]||'var(--line)'}">
+        <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${hi(it.titulo,q)}</a></h3>
+        <div class="meta"><span class="badge">${esc(it.tipo)}</span><span>${hi(it.sociedade,q)} · ${esc(it.revista)} · ${it.ano}</span><span class="tema">${hi(it.tema,q)}</span>${recente(it.adicionado)?'<span class="novo">novo</span>':''}</div>
+        <p>${hi(it.resumo,q)}</p>
+      </li>`).join('')+'</ul>';
+  }
+  $('out').innerHTML=html;
+}
+
+$('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;
+  try{history.replaceState(null,'',cat?'#'+slug(cat):location.pathname)}catch(_){}
+  render();window.scrollTo({top:document.querySelector('.tools').offsetTop-1});});
+$('q').addEventListener('input',()=>{if(cat){cat='';try{history.replaceState(null,'',location.pathname)}catch(_){}}render();});
+window.addEventListener('hashchange',()=>{if(!DATA)return;const h=location.hash.slice(1);cat=DATA.categorias.find(c=>slug(c)===h)||'';render();});
+$('tipo').addEventListener('change',render);
+
+fetch('consensos.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  DATA=d;
+  const h=location.hash.slice(1);cat=d.categorias.find(c=>slug(c)===h)||'';
+  $('tipo').innerHTML+=d.tipos.filter(t=>d.itens.some(i=>i.tipo===t)).map(t=>`<option>${esc(t)}</option>`).join('');
+  const dt=d.atualizado.split('-').reverse().join('/');
+  $('sub').textContent=`Consensos, diretrizes e léxicos recentes de imagem, com o que muda no laudo. ${d.itens.length} referências · atualizado em ${dt}.`;
+  render();
+}).catch(()=>{$('out').innerHTML='<p class="empty">Não foi possível carregar a lista agora. Recarregue a página.</p>'});
+</script>
+</body>
+</html>
