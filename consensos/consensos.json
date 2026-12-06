@@ -32,6 +32,19 @@
  ],
  "itens": [
   {
+   "id": "esge-estenoses-biliares-benignas-e-malignas-manejo-e-drenage",
+   "titulo": "Biliary stricture management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline",
+   "sociedade": "ESGE",
+   "revista": "Endoscopy",
+   "ano": 2026,
+   "tipo": "Diretriz",
+   "categoria": "Fígado e vias biliares",
+   "tema": "Estenoses biliares benignas e malignas: manejo e drenagem",
+   "url": "https://doi.org/10.1055/a-2921-6492",
+   "resumo": "Orienta a drenagem conforme a etiologia da estenose (pós-colecistectomia, pós-transplante, pancreatite crônica, CEP, maligna distal) e desaconselha prótese metálica não recoberta antes de confirmar a etiologia; o laudo deve definir nível, extensão e causa provável da estenose.",
+   "adicionado": "2026-12-06"
+  },
+  {
    "id": "easl-carcinoma-hepatocelular-2025",
    "titulo": "EASL Clinical Practice Guidelines on the management of hepatocellular carcinoma",
    "sociedade": "EASL",
@@ -69,6 +82,19 @@
    "url": "https://doi.org/10.2214/AJR.24.32035",
    "resumo": "Validação do algoritmo LR-TR v2024 após terapias não radioativas, incluindo o papel das características ancilares.",
    "adicionado": "2026-12-02"
+  },
+  {
+   "id": "idsa-colecistite-e-colangite-agudas-escolha-do-exame-de-imag",
+   "titulo": "2024 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Complicated Intraabdominal Infections: Diagnostic Imaging of Suspected Acute Cholecystitis and Acute Cholangitis in Adults, Children, and Pregnant People",
+   "sociedade": "IDSA",
+   "revista": "Clinical Infectious Diseases",
+   "ano": 2024,
+   "tipo": "Diretriz",
+   "categoria": "Fígado e vias biliares",
+   "tema": "Colecistite e colangite agudas: escolha do exame de imagem",
+   "url": "https://doi.org/10.1093/cid/ciae349",
+   "resumo": "Recomendações baseadas em GRADE sobre qual método de imagem usar na suspeita de colecistite aguda e de colangite aguda em adultos, crianças e gestantes.",
+   "adicionado": "2026-12-06"
   },
   {
    "id": "aasld-hipertensao-portal-2024",
