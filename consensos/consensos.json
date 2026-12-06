@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05",
+ "atualizado": "2026-12-06",
  "categorias": [
   "Neurorradiologia",
   "Cabeça e pescoço",
@@ -305,6 +305,19 @@
    "adicionado": "2026-12-04"
   },
   {
+   "id": "nanets-tumor-neuroendocrino-retal-estadios-i-iii-2026",
+   "titulo": "NANETS Guidelines for the diagnosis and management of stage I-III rectal neuroendocrine tumors",
+   "sociedade": "NANETS",
+   "revista": "Endocrine-Related Cancer",
+   "ano": 2026,
+   "tipo": "Diretriz",
+   "categoria": "Reto e ânus",
+   "tema": "Tumor neuroendócrino retal (estádios I-III)",
+   "url": "https://doi.org/10.1530/ERC-25-0303",
+   "resumo": "Diretriz GRADE/Delphi sobre estadiamento, tratamento e seguimento de TNE retal; a RM pélvica entra no estadiamento e no seguimento, com descrição do sítio de ressecção e dos linfonodos mesorretais e pélvicos, considerando fatores de risco (tamanho > 10 mm, G2, invasão linfovascular, margem R1).",
+   "adicionado": "2026-12-06"
+  },
+  {
    "id": "escp-fistula-perianal-2024",
    "titulo": "European Society of Coloproctology: guidelines for diagnosis and treatment of cryptoglandular anal fistula",
    "sociedade": "ESCP",
@@ -420,6 +433,19 @@
    "url": "https://doi.org/10.1007/s00330-025-11611-3",
    "resumo": "Padroniza preparo (jejum, antiperistáltico, preparo intestinal, bexiga moderadamente cheia), protocolo com T2 multiplanar, T1/T1FS e cobertura renal, léxico e análise por compartimentos. Ligamento uterossacro é anormal se houver nódulo ou espiculação em dois planos, ou foco hiperintenso em T1.",
    "adicionado": "2026-11-27"
+  },
+  {
+   "id": "rsna-adenomiose-2025",
+   "titulo": "Imaging Spectrum of Typical and Atypical Adenomyosis",
+   "sociedade": "RSNA",
+   "revista": "RadioGraphics",
+   "ano": 2025,
+   "tipo": "Revisão",
+   "categoria": "Pelve feminina",
+   "tema": "Adenomiose",
+   "url": "https://doi.org/10.1148/rg.240152",
+   "resumo": "Revisão do espectro de adenomiose na US e na RM (difusa, focal, adenomioma, externa, formas atípicas) e diagnósticos diferenciais; útil para padronizar a descrição do tipo e da zona juncional, já que ainda não há léxico de RM consensual.",
+   "adicionado": "2026-12-06"
   },
   {
    "id": "esur-cancer-de-ovario-2025",
