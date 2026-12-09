@@ -383,6 +383,19 @@
    "adicionado": "2026-12-04"
   },
   {
+   "id": "consenso-delphi-interdisciplinar-11-sociedades-de-radiologia",
+   "titulo": "Structured magnetic resonance imaging and endoanal ultrasound anal fistulas reporting template (SMART): an interdisciplinary Delphi consensus",
+   "sociedade": "Consenso Delphi interdisciplinar (11 sociedades de radiologia e cirurgia)",
+   "revista": "World J Gastrointest Surg",
+   "ano": 2024,
+   "tipo": "Consenso",
+   "categoria": "Reto e ânus",
+   "tema": "Fístula anal criptoglandular — laudo estruturado",
+   "url": "https://doi.org/10.4240/wjgs.v16.i10.3288",
+   "resumo": "Define o conjunto mínimo do laudo de fístula anal na RM e no USG endoanal: trajeto primário, extensões secundárias, orifício interno, relação com os esfíncteres e coleções.",
+   "adicionado": "2026-12-09"
+  },
+  {
    "id": "consenso-multidisciplinar-tumores-do-apendice-2026",
    "titulo": "Consensus guideline for appendiceal tumors, Part 2: tumors with peritoneal involvement",
    "sociedade": "Consenso multidisciplinar",
@@ -563,6 +576,19 @@
    "url": "https://doi.org/10.1007/s11547-026-02279-w",
    "resumo": "Modelo de pedido e de laudo estruturado com descritores consensuais: prolapso, dissinergia, retocele e inércia retal.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "acr-seguranca-em-rm-implantes-e-dispositivos-2025",
+   "titulo": "American College of Radiology Manual on MR Safety: 2024 Update and Revisions",
+   "sociedade": "ACR",
+   "revista": "Radiology",
+   "ano": 2025,
+   "tipo": "Recomendações",
+   "categoria": "Contraste e segurança",
+   "tema": "Segurança em RM — implantes e dispositivos",
+   "url": "https://doi.org/10.1148/radiol.241405",
+   "resumo": "Reorganiza as recomendações do ACR de segurança em RM num manual único, incluindo triagem e conduta para implantes ativos (como neuroestimuladores) segundo as condições do fabricante.",
+   "adicionado": "2026-12-09"
   }
  ]
 }
