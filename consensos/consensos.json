@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06",
+ "atualizado": "2026-12-09",
  "categorias": [
   "Neurorradiologia",
   "Cabeça e pescoço",
@@ -69,6 +69,19 @@
    "url": "https://doi.org/10.1016/j.ctrv.2025.102926",
    "resumo": "RM hepática com difusão e contraste hepatobiliar na caracterização e no planejamento terapêutico das metástases hepáticas de câncer colorretal.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "esgar-colangite-esclerosante-primaria-protocolo-de-rm-colang",
+   "titulo": "ESGAR consensus statement on MR imaging in primary sclerosing cholangitis",
+   "sociedade": "ESGAR",
+   "revista": "European Radiology",
+   "ano": 2025,
+   "tipo": "Consenso",
+   "categoria": "Fígado e vias biliares",
+   "tema": "Colangite esclerosante primária: protocolo de RM/colangio-RM e laudo estruturado",
+   "url": "https://doi.org/10.1007/s00330-025-11583-4",
+   "resumo": "Define como e quando fazer RM/colangio-RM na CEP e propõe um modelo de laudo estruturado. Padroniza a descrição de estenoses, dilatações, alterações do parênquima, sinais de hipertensão portal e lesões suspeitas.",
+   "adicionado": "2026-12-09"
   },
   {
    "id": "ajr-carcinoma-hepatocelular-2025",
@@ -186,6 +199,19 @@
    "url": "https://doi.org/10.1016/j.dld.2024.04.027",
    "resumo": "Papilectomia endoscópica só quando a ressecção R0 é possível; seguimento endoscópico com imagem de apoio para avaliar os ductos.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "sar-disease-focused-panel-de-pdac-estudo-de-validacao-vigila",
+   "titulo": "CT Surveillance for Local Recurrence After Pancreatic Cancer Resection: Evaluation of Imaging Findings From the SAR Disease-Focused Panel Consensus Statement",
+   "sociedade": "SAR (Disease-Focused Panel de PDAC) – estudo de validação",
+   "revista": "AJR American Journal of Roentgenology",
+   "ano": 2024,
+   "tipo": "Estudo",
+   "categoria": "Pâncreas e papila",
+   "tema": "Vigilância por TC de recidiva local após ressecção de adenocarcinoma de pâncreas",
+   "url": "https://doi.org/10.2214/AJR.24.31563",
+   "resumo": "Aplica os critérios do consenso SAR para recidiva local após ressecção de PDAC: tecido mole novo ou crescente no leito cirúrgico, sobretudo envolvendo vasos com estreitamento luminal, é o achado mais sugestivo. Densificação isolada tem baixa concordância entre leitores.",
+   "adicionado": "2026-12-09"
   },
   {
    "id": "kyoto-iap-cistos-pancreaticos-ipmn-2024",
@@ -407,6 +433,19 @@
    "url": "https://doi.org/10.1016/j.ijgc.2025.102747",
    "resumo": "Inclui recomendações de seguimento após quimiorradiação; RM pélvica é o método preferencial na suspeita de recidiva local.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "rsna-radiology-diferenciacao-entre-leiomiossarcoma-e-leiomio",
+   "titulo": "How I Do It: Identifying Signs to Differentiate Uterine Sarcoma (Leiomyosarcoma) from Leiomyomas at MRI",
+   "sociedade": "RSNA (Radiology)",
+   "revista": "Radiology",
+   "ano": 2026,
+   "tipo": "Revisão",
+   "categoria": "Pelve feminina",
+   "tema": "Diferenciação entre leiomiossarcoma e leiomioma na RM",
+   "url": "https://doi.org/10.1148/radiol.252877",
+   "resumo": "Revisão prática dos sinais de RM que ajudam a diferenciar leiomiossarcoma de leiomioma, como sinal intermediário/alto em T2, restrição à difusão, necrose e margens irregulares. Útil para descrever nódulos miometriais atípicos.",
+   "adicionado": "2026-12-09"
   },
   {
    "id": "rsna-lesoes-anexiais-protocolo-de-rm-para-o-rads-mri-2026",
