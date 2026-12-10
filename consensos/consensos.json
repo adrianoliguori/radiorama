@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09",
+ "atualizado": "2026-12-10",
  "categorias": [
   "Neurorradiologia",
   "Cabeça e pescoço",
@@ -31,6 +31,19 @@
   "Estudo"
  ],
  "itens": [
+  {
+   "id": "eanm-snmmi-endossado-por-acr-esso-estro-eusobi-esr-eusoma-fd",
+   "titulo": "Joint EANM-SNMMI guideline on the role of 2-[18F]FDG PET/CT in no special type breast cancer (endorsed by the ACR, ESSO, ESTRO, EUSOBI/ESR, and EUSOMA)",
+   "sociedade": "EANM, SNMMI (endossado por ACR, ESSO, ESTRO, EUSOBI/ESR, EUSOMA)",
+   "revista": "European Journal of Nuclear Medicine and Molecular Imaging",
+   "ano": 2024,
+   "tipo": "Diretriz",
+   "categoria": "Mama",
+   "tema": "FDG PET/CT no câncer de mama tipo não especial",
+   "url": "https://doi.org/10.1007/s00259-024-06696-9",
+   "resumo": "Define as indicações do FDG PET/CT no estadiamento, na suspeita de recidiva/metástase e na avaliação de resposta sistêmica no carcinoma de mama tipo não especial; o laudo deve usar critérios de resposta padronizados e considerar armadilhas inflamatórias.",
+   "adicionado": "2026-12-10"
+  },
   {
    "id": "esge-estenoses-biliares-benignas-e-malignas-manejo-e-drenage",
    "titulo": "Biliary stricture management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline",
@@ -422,6 +435,45 @@
    "adicionado": "2026-12-04"
   },
   {
+   "id": "grupo-multidisciplinar-estudo-unicentrico-lesoes-osseas-e-li",
+   "titulo": "Evaluating indeterminate bone lesions and lymph nodes on PSMA-PET: a multidisciplinary consensus algorithm and 1-year implementation results",
+   "sociedade": "Grupo multidisciplinar (estudo unicêntrico)",
+   "revista": "European Radiology",
+   "ano": 2026,
+   "tipo": "Estudo",
+   "categoria": "Próstata",
+   "tema": "Lesões ósseas e linfonodais indeterminadas no PET PSMA",
+   "url": "https://doi.org/10.1007/s00330-025-12301-w",
+   "resumo": "Algoritmo que combina localização, aspecto na imagem convencional, características no PET PSMA e dados clínico-patológicos para classificar lesões ósseas e linfonodais indeterminadas, com melhor acurácia que PSMA-RADS e PROMISE V2 isolados.",
+   "adicionado": "2026-12-10"
+  },
+  {
+   "id": "painel-internacional-multidisciplinar-sparc-laudo-padronizad",
+   "titulo": "SPARC: The Standardised Prostate-specific Membrane Antigen Positron Emission Tomography/Computed Tomography Analysis and Reporting Consensus: A Delphi Analysis",
+   "sociedade": "Painel internacional multidisciplinar (SPARC)",
+   "revista": "European Urology",
+   "ano": 2026,
+   "tipo": "Consenso",
+   "categoria": "Próstata",
+   "tema": "Laudo padronizado do PET/CT PSMA",
+   "url": "https://doi.org/10.1016/j.eururo.2025.08.005",
+   "resumo": "Consenso Delphi que adota miTNM (PROMISE), escore de expressão PSMA (miPSMA) e escore PRIMARY como estrutura comum do laudo PSMA no estadiamento primário, na recidiva bioquímica e na resposta ao tratamento.",
+   "adicionado": "2026-12-10"
+  },
+  {
+   "id": "eanm-imagem-molecular-e-teranostica-no-cancer-de-prostata-20",
+   "titulo": "European Association of Nuclear Medicine Focus 5: Consensus on Molecular Imaging and Theranostics in Prostate Cancer",
+   "sociedade": "EANM",
+   "revista": "European Urology",
+   "ano": 2024,
+   "tipo": "Consenso",
+   "categoria": "Próstata",
+   "tema": "Imagem molecular e teranóstica no câncer de próstata",
+   "url": "https://doi.org/10.1016/j.eururo.2023.09.003",
+   "resumo": "Recomenda PSMA PET no estadiamento do risco intermediário desfavorável e alto e no reestadiamento da recidiva suspeita; define doença oligometastática como até 5 metástases, mesmo com imagem avançada.",
+   "adicionado": "2026-12-10"
+  },
+  {
    "id": "esur-esui-qualidade-da-rm-de-prostata-2024",
    "titulo": "PI-QUAL version 2: an update of a standardised scoring system for the assessment of image quality of prostate MRI",
    "sociedade": "ESUR/ESUI",
@@ -576,6 +628,58 @@
    "url": "https://doi.org/10.1007/s11547-026-02279-w",
    "resumo": "Modelo de pedido e de laudo estruturado com descritores consensuais: prolapso, dissinergia, retocele e inércia retal.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "painel-multidisciplinar-medicina-nuclear-e-hematologia-fdg-p",
+   "titulo": "PET-guided early identification of CAR-T candidates in diffuse large b-cell lymphoma: a multidisciplinary expert consensus",
+   "sociedade": "Painel multidisciplinar (medicina nuclear e hematologia)",
+   "revista": "European Journal of Nuclear Medicine and Molecular Imaging",
+   "ano": 2026,
+   "tipo": "Consenso",
+   "categoria": "Oncologia geral",
+   "tema": "FDG PET no LDGCB e indicação de CAR-T",
+   "url": "https://doi.org/10.1007/s00259-026-07999-9",
+   "resumo": "Integra o PET basal (volume metabólico), interino (Deauville, ΔSUVmax) e de fim de tratamento para identificar cedo pacientes refratários candidatos a CAR-T; recomenda aquisição e laudo padronizados.",
+   "adicionado": "2026-12-10"
+  },
+  {
+   "id": "eanm-snmmi-fdg-pet-hibrido-em-infeccao-e-inflamacao-no-adult",
+   "titulo": "EANM/SNMMI guideline/procedure standard for [18F]FDG hybrid PET use in infection and inflammation in adults v2.0",
+   "sociedade": "EANM, SNMMI",
+   "revista": "European Journal of Nuclear Medicine and Molecular Imaging",
+   "ano": 2025,
+   "tipo": "Diretriz",
+   "categoria": "Oncologia geral",
+   "tema": "FDG PET híbrido em infecção e inflamação no adulto",
+   "url": "https://doi.org/10.1007/s00259-024-06915-3",
+   "resumo": "Atualiza indicações, protocolo, critérios de interpretação e armadilhas do FDG PET em doenças infecciosas e inflamatórias do adulto; a monitorização de resposta continua sendo a aplicação menos estabelecida.",
+   "adicionado": "2026-12-10"
+  },
+  {
+   "id": "esoi-esr-imagem-no-linfoma-estadiamento-e-resposta-lugano-de",
+   "titulo": "ESR Essentials: imaging of lymphoma-practice recommendations by the European Society of Oncologic Imaging",
+   "sociedade": "ESOI, ESR",
+   "revista": "European Radiology",
+   "ano": 2025,
+   "tipo": "Recomendações",
+   "categoria": "Oncologia geral",
+   "tema": "Imagem no linfoma: estadiamento e resposta (Lugano/Deauville)",
+   "url": "https://doi.org/10.1007/s00330-024-11213-5",
+   "resumo": "FDG PET/CT para a maioria dos linfomas, com escala de 5 pontos (Deauville) na resposta dos linfomas FDG-ávidos (captação ≤ fígado = resposta completa); nos não ávidos, resposta pela TC com linfonodos ≤ 1,5 cm no eixo longo.",
+   "adicionado": "2026-12-10"
+  },
+  {
+   "id": "eanm-fdg-pet-ct-na-febre-e-inflamacao-de-origem-indeterminad",
+   "titulo": "EANM consensus document on the use of [18F]FDG PET/CT in fever and inflammation of unknown origin",
+   "sociedade": "EANM",
+   "revista": "European Journal of Nuclear Medicine and Molecular Imaging",
+   "ano": 2024,
+   "tipo": "Consenso",
+   "categoria": "Oncologia geral",
+   "tema": "FDG PET/CT na febre e inflamação de origem indeterminada",
+   "url": "https://doi.org/10.1007/s00259-024-06732-8",
+   "resumo": "Rendimento diagnóstico do FDG PET/CT de 50–60% na febre/inflamação de origem indeterminada; exame positivo orienta tratamento ou biópsia e exame negativo também é informativo, excluindo foco e sugerindo bom prognóstico.",
+   "adicionado": "2026-12-10"
   },
   {
    "id": "acr-seguranca-em-rm-implantes-e-dispositivos-2025",
