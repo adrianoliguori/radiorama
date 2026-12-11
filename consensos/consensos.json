@@ -435,6 +435,19 @@
    "adicionado": "2026-12-04"
   },
   {
+   "id": "rm-das-massas-renais-cisticas-e-solidas-2025",
+   "titulo": "Update on MR Imaging of Cystic and Solid Renal Masses: An Evidence-Based Review",
+   "sociedade": "—",
+   "revista": "Magnetic Resonance Imaging Clinics of North America",
+   "ano": 2025,
+   "tipo": "Revisão",
+   "categoria": "Rins, adrenais e retroperitônio",
+   "tema": "RM das massas renais císticas e sólidas",
+   "url": "https://doi.org/10.1016/j.mric.2025.06.001",
+   "resumo": "Revisão baseada em evidências dos sistemas de classificação à RM das massas renais císticas e sólidas, por probabilidade de malignidade e subtipo.",
+   "adicionado": "2026-12-10"
+  },
+  {
    "id": "grupo-multidisciplinar-estudo-unicentrico-lesoes-osseas-e-li",
    "titulo": "Evaluating indeterminate bone lesions and lymph nodes on PSMA-PET: a multidisciplinary consensus algorithm and 1-year implementation results",
    "sociedade": "Grupo multidisciplinar (estudo unicêntrico)",
@@ -458,6 +471,19 @@
    "tema": "Laudo padronizado do PET/CT PSMA",
    "url": "https://doi.org/10.1016/j.eururo.2025.08.005",
    "resumo": "Consenso Delphi que adota miTNM (PROMISE), escore de expressão PSMA (miPSMA) e escore PRIMARY como estrutura comum do laudo PSMA no estadiamento primário, na recidiva bioquímica e na resposta ao tratamento.",
+   "adicionado": "2026-12-10"
+  },
+  {
+   "id": "eau-eanm-estro-esur-isup-siog-rastreamento-diagnostico-e-tra",
+   "titulo": "EAU-EANM-ESTRO-ESUR-ISUP-SIOG Guidelines on Prostate Cancer-2024 Update. Part I: Screening, Diagnosis, and Local Treatment with Curative Intent",
+   "sociedade": "EAU, EANM, ESTRO, ESUR, ISUP, SIOG",
+   "revista": "European Urology",
+   "ano": 2024,
+   "tipo": "Diretriz",
+   "categoria": "Próstata",
+   "tema": "Rastreamento, diagnóstico e tratamento local do câncer de próstata",
+   "url": "https://doi.org/10.1016/j.eururo.2024.03.027",
+   "resumo": "Recomenda RM multiparamétrica antes da biópsia para evitar biópsias desnecessárias e, quando indicada, biópsia dirigida combinada à sistemática; PET-PSMA é o método mais sensível para disseminação metastática.",
    "adicionado": "2026-12-10"
   },
   {
@@ -615,6 +641,45 @@
    "url": "https://doi.org/10.1002/uog.27560",
    "resumo": "Consenso multissocietário sobre US transvaginal e RM no mapeamento da endometriose profunda: terminologia comum entre os métodos e sítios que devem ser descritos.",
    "adicionado": "2026-11-27"
+  },
+  {
+   "id": "comparacao-das-diretrizes-sobre-acretismo-placentario-2024",
+   "titulo": "Placenta Accreta Spectrum: A Comprehensive Review of Guidelines",
+   "sociedade": "—",
+   "revista": "Obstetrical & Gynecological Survey",
+   "ano": 2024,
+   "tipo": "Revisão",
+   "categoria": "Pelve feminina",
+   "tema": "Comparação das diretrizes sobre acretismo placentário",
+   "url": "https://doi.org/10.1097/OGX.0000000000001274",
+   "resumo": "Compara as principais diretrizes publicadas sobre diagnóstico e manejo do espectro do acretismo placentário.",
+   "adicionado": "2026-12-10"
+  },
+  {
+   "id": "acr-o-rads-us-versao-2022-2023",
+   "titulo": "O-RADS US v2022: An Update from the American College of Radiology's Ovarian-Adnexal Reporting and Data System US Committee",
+   "sociedade": "ACR",
+   "revista": "Radiology",
+   "ano": 2023,
+   "tipo": "Léxico/RADS",
+   "categoria": "Pelve feminina",
+   "tema": "O-RADS US versão 2022",
+   "url": "https://doi.org/10.1148/radiol.230685",
+   "resumo": "Atualiza o léxico e a estratificação de risco das lesões anexiais à USG, com orientação de conduta.",
+   "adicionado": "2026-12-10"
+  },
+  {
+   "id": "sar-esur-rm-no-espectro-do-acretismo-placentario-lexico-sar",
+   "titulo": "Placenta Accreta Spectrum Disorders: Update and Pictorial Review of the SAR-ESUR Joint Consensus Statement for MRI",
+   "sociedade": "SAR/ESUR",
+   "revista": "RadioGraphics",
+   "ano": 2023,
+   "tipo": "Revisão",
+   "categoria": "Pelve feminina",
+   "tema": "RM no espectro do acretismo placentário: léxico SAR-ESUR",
+   "url": "https://doi.org/10.1148/rg.220090",
+   "resumo": "Revisão ilustrada do consenso conjunto SAR-ESUR: a RM complementa a USG quando o diagnóstico é duvidoso e mapeia extensão e topografia da invasão para o planejamento cirúrgico, com léxico padronizado dos sinais.",
+   "adicionado": "2026-12-10"
   },
   {
    "id": "esur-defecorressonancia-2026",
