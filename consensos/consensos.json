@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10",
+ "atualizado": "2026-12-11",
  "categorias": [
   "Neurorradiologia",
   "Cabeça e pescoço",
@@ -344,6 +344,19 @@
    "adicionado": "2026-11-27"
   },
   {
+   "id": "enets-tne-bem-diferenciado-de-intestino-delgado-2024",
+   "titulo": "European Neuroendocrine Tumor Society (ENETS) 2024 guidance paper for the management of well-differentiated small intestine neuroendocrine tumours",
+   "sociedade": "ENETS",
+   "revista": "Journal of Neuroendocrinology",
+   "ano": 2024,
+   "tipo": "Diretriz",
+   "categoria": "Intestino delgado e cólon",
+   "tema": "TNE bem diferenciado de intestino delgado",
+   "url": "https://doi.org/10.1111/jne.13423",
+   "resumo": "Estadiamento e seguimento com imagem funcional (PET de receptor de somatostatina) e seccional; descrever massa mesentérica com reação desmoplásica, relação com vasos mesentéricos e metástases hepáticas.",
+   "adicionado": "2026-12-11"
+  },
+  {
    "id": "esgar-cancer-de-reto-2026",
    "titulo": "MRI to guide clinical management of rectal cancer: updated ESGAR consensus recommendations – Part I, primary staging",
    "sociedade": "ESGAR",
@@ -446,6 +459,32 @@
    "url": "https://doi.org/10.1016/j.mric.2025.06.001",
    "resumo": "Revisão baseada em evidências dos sistemas de classificação à RM das massas renais císticas e sólidas, por probabilidade de malignidade e subtipo.",
    "adicionado": "2026-12-10"
+  },
+  {
+   "id": "classificacao-de-bosniak-de-massas-renais-cisticas-2024",
+   "titulo": "Bosniak Classification: Looking Back, Looking Forward",
+   "sociedade": "—",
+   "revista": "Academic Radiology",
+   "ano": 2024,
+   "tipo": "Revisão",
+   "categoria": "Rins, adrenais e retroperitônio",
+   "tema": "Classificação de Bosniak de massas renais císticas",
+   "url": "https://doi.org/10.1016/j.acra.2023.12.019",
+   "resumo": "Revisa a evolução da classificação de Bosniak até a versão 2019 (definições de septos, paredes e realce em TC e RM) e perspectivas futuras.",
+   "adicionado": "2026-12-11"
+  },
+  {
+   "id": "eau-cancer-de-bexiga-musculo-invasivo-e-metastatico-2025",
+   "titulo": "European Association of Urology Guidelines on Muscle-invasive and Metastatic Bladder Cancer: Summary of the 2025 Guidelines",
+   "sociedade": "EAU",
+   "revista": "European Urology",
+   "ano": 2025,
+   "tipo": "Diretriz",
+   "categoria": "Bexiga e vias urinárias",
+   "tema": "Câncer de bexiga músculo-invasivo e metastático",
+   "url": "https://doi.org/10.1016/j.eururo.2025.02.019",
+   "resumo": "Seguimento pós-cistectomia com TC/RM para recidiva local, linfonodal e do trato urinário superior e avaliação da derivação urinária.",
+   "adicionado": "2026-12-11"
   },
   {
    "id": "grupo-multidisciplinar-estudo-unicentrico-lesoes-osseas-e-li",
@@ -563,6 +602,19 @@
    "url": "https://doi.org/10.1002/uog.29288",
    "resumo": "Define critérios de imagem para endometriose superficial (implantes peritoneais), úteis para correlacionar achados de US com a RM.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "esgo-estro-esp-carcinoma-de-endometrio-2025",
+   "titulo": "ESGO-ESTRO-ESP guidelines for the management of patients with endometrial carcinoma: update 2025",
+   "sociedade": "ESGO, ESTRO, ESP",
+   "revista": "The Lancet Oncology",
+   "ano": 2025,
+   "tipo": "Diretriz",
+   "categoria": "Pelve feminina",
+   "tema": "Carcinoma de endométrio",
+   "url": "https://doi.org/10.1016/S1470-2045(25)00167-6",
+   "resumo": "Incorpora o estadiamento FIGO 2023 com classificação molecular e atualiza o manejo da doença localizada, recorrente e metastática.",
+   "adicionado": "2026-12-11"
   },
   {
    "id": "esur-endometriose-2025-2",
@@ -758,6 +810,19 @@
    "url": "https://doi.org/10.1007/s00259-024-06732-8",
    "resumo": "Rendimento diagnóstico do FDG PET/CT de 50–60% na febre/inflamação de origem indeterminada; exame positivo orienta tratamento ou biópsia e exame negativo também é informativo, excluindo foco e sugerindo bom prognóstico.",
    "adicionado": "2026-12-10"
+  },
+  {
+   "id": "sfndt-sfr-esur-acr-nkf-car-revisao-contraste-iodado-e-gadoli",
+   "titulo": "Iodinated and gadolinium-based contrast agents in patients with chronic kidney disease: a review of international guidelines",
+   "sociedade": "SFNDT/SFR, ESUR, ACR/NKF, CAR (revisão)",
+   "revista": "Néphrologie & Thérapeutique",
+   "ano": 2026,
+   "tipo": "Revisão",
+   "categoria": "Contraste e segurança",
+   "tema": "Contraste iodado e gadolínio na doença renal crônica",
+   "url": "https://doi.org/10.1684/ndt.2026.169",
+   "resumo": "Compara as diretrizes internacionais sobre contraste na DRC; agentes de gadolínio do grupo II são considerados seguros mesmo em DRC avançada e a indicação clínica não deve ser adiada.",
+   "adicionado": "2026-12-11"
   },
   {
    "id": "acr-seguranca-em-rm-implantes-e-dispositivos-2025",
