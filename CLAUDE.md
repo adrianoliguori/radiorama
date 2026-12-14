@@ -9,6 +9,6 @@ O Netlify publica em produção (radiorama.com.br) tudo que entra na branch
 - Nunca faça push direto na branch de produção.
 - Só faça o merge de `dev` na branch de produção quando o Dr. Adriano pedir,
   juntando várias mudanças num único merge. Há também uma publicação
-  automática agendada nos dias 1 e 16 de cada mês, que leva a `dev` para produção.
+  automática agendada toda segunda-feira às 6h, que leva a `dev` para produção.
 - Para conferir antes de publicar, use o deploy da branch:
   https://dev--radiorama.netlify.app (exige login no Netlify).
