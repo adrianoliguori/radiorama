@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11",
+ "atualizado": "2026-12-15",
  "categorias": [
   "Neurorradiologia",
   "Cabeça e pescoço",
@@ -199,6 +199,19 @@
    "url": "https://doi.org/10.1016/j.cgh.2026.07.013",
    "resumo": "Vigilância após papilectomia; na imagem, avaliar dilatação biliopancreática, extensão intraductal e sinais de recidiva ou lesão residual.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "american-society-for-gastrointestinal-endoscopy-asge-pancrea",
+   "titulo": "American Society for Gastrointestinal Endoscopy guideline on the role of endoscopy in the management of chronic pancreatitis: summary and recommendations",
+   "sociedade": "American Society for Gastrointestinal Endoscopy (ASGE)",
+   "revista": "Gastrointest Endosc",
+   "ano": 2024,
+   "tipo": "Diretriz",
+   "categoria": "Pâncreas e papila",
+   "tema": "Pancreatite crônica",
+   "url": "https://doi.org/10.1016/j.gie.2024.05.016",
+   "resumo": "A escolha entre cirurgia, CPRE/pancreatoscopia e litotripsia depende do tamanho e da localização de cálculos e estenoses do ducto pancreático, além de estenose biliar e pseudocistos; o laudo deve descrever esses itens.",
+   "adicionado": "2026-12-15"
   },
   {
    "id": "tncd-snfge-et-al-neoplasias-ampulares-2024",
