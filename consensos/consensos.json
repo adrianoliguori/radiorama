@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15",
+ "atualizado": "2026-12-16",
  "categorias": [
   "Neurorradiologia",
   "Cabeça e pescoço",
@@ -31,6 +31,32 @@
   "Estudo"
  ],
  "itens": [
+  {
+   "id": "ajr-expert-panel-rm-pulmonar-2025",
+   "titulo": "Lung MRI: Indications, Capabilities, and Techniques-AJR Expert Panel Narrative Review",
+   "sociedade": "AJR Expert Panel",
+   "revista": "AJR Am J Roentgenol",
+   "ano": 2025,
+   "tipo": "Recomendações",
+   "categoria": "Tórax",
+   "tema": "RM pulmonar",
+   "url": "https://doi.org/10.2214/AJR.25.32637",
+   "resumo": "Revisa indicações e protocolos de RM pulmonar com sequências amplamente disponíveis e traz recomendações de consenso; útil para caracterização de lesões, estadiamento e seguimento, ressalvando limitações para enfisema, calcificações e pequenos nódulos.",
+   "adicionado": "2026-12-16"
+  },
+  {
+   "id": "american-college-of-radiology-acr-rastreamento-de-cancer-de",
+   "titulo": "ACR Lung-RADS v2022: Assessment Categories and Management Recommendations",
+   "sociedade": "American College of Radiology (ACR)",
+   "revista": "Chest",
+   "ano": 2024,
+   "tipo": "Léxico/RADS",
+   "categoria": "Tórax",
+   "tema": "Rastreamento de câncer de pulmão",
+   "url": "https://doi.org/10.1016/j.chest.2023.10.028",
+   "resumo": "Atualiza as categorias e a conduta de nódulos no rastreamento por TC de baixa dose, com orientação para cistos atípicos, nódulos justapleurais e de via aérea, achados infecciosos e conduta escalonada.",
+   "adicionado": "2026-12-16"
+  },
   {
    "id": "eanm-snmmi-endossado-por-acr-esso-estro-eusobi-esr-eusoma-fd",
    "titulo": "Joint EANM-SNMMI guideline on the role of 2-[18F]FDG PET/CT in no special type breast cancer (endorsed by the ACR, ESSO, ESTRO, EUSOBI/ESR, and EUSOMA)",
