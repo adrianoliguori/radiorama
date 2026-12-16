@@ -84,6 +84,19 @@
    "adicionado": "2026-12-06"
   },
   {
+   "id": "ahpba-metastases-hepaticas-colorretais-ressecabilidade-2025",
+   "titulo": "Assessment and treatment considerations for patients with colorectal liver metastases: AHPBA consensus guideline and update for surgeons",
+   "sociedade": "AHPBA",
+   "revista": "HPB (Oxford)",
+   "ano": 2025,
+   "tipo": "Diretriz",
+   "categoria": "Fígado e vias biliares",
+   "tema": "Metástases hepáticas colorretais — ressecabilidade",
+   "url": "https://doi.org/10.1016/j.hpb.2024.12.006",
+   "resumo": "Diretriz de consenso sobre avaliação de ressecabilidade das metástases hepáticas colorretais; relevante informar número, tamanho, segmentos e relação vascular das lesões.",
+   "adicionado": "2026-12-16"
+  },
+  {
    "id": "easl-carcinoma-hepatocelular-2025",
    "titulo": "EASL Clinical Practice Guidelines on the management of hepatocellular carcinoma",
    "sociedade": "EASL",
@@ -513,6 +526,19 @@
    "adicionado": "2026-12-11"
   },
   {
+   "id": "esmo-carcinoma-de-celulas-renais-2024",
+   "titulo": "Renal cell carcinoma: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+   "sociedade": "ESMO",
+   "revista": "Annals of Oncology",
+   "ano": 2024,
+   "tipo": "Diretriz",
+   "categoria": "Rins, adrenais e retroperitônio",
+   "tema": "Carcinoma de células renais",
+   "url": "https://doi.org/10.1016/j.annonc.2024.05.537",
+   "resumo": "Diretriz atual de diagnóstico, estadiamento e seguimento do carcinoma de células renais.",
+   "adicionado": "2026-12-16"
+  },
+  {
    "id": "eau-cancer-de-bexiga-musculo-invasivo-e-metastatico-2025",
    "titulo": "European Association of Urology Guidelines on Muscle-invasive and Metastatic Bladder Cancer: Summary of the 2025 Guidelines",
    "sociedade": "EAU",
@@ -602,6 +628,19 @@
    "url": "https://doi.org/10.1016/j.ijgc.2025.102747",
    "resumo": "Inclui recomendações de seguimento após quimiorradiação; RM pélvica é o método preferencial na suspeita de recidiva local.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "esur-cancer-de-colo-e-endometrio-estadiamento-por-rm-2026",
+   "titulo": "ESR Essentials: uterine cancers - practice recommendations by the European Society of Urogenital Radiology",
+   "sociedade": "ESUR",
+   "revista": "European Radiology",
+   "ano": 2026,
+   "tipo": "Recomendações",
+   "categoria": "Pelve feminina",
+   "tema": "Câncer de colo e endométrio — estadiamento por RM",
+   "url": "https://doi.org/10.1007/s00330-026-12705-2",
+   "resumo": "Protocolo multiparamétrico (T2 de alta resolução, difusão e contraste dinâmico) e itens obrigatórios do laudo no estadiamento de câncer de colo e de endométrio.",
+   "adicionado": "2026-12-16"
   },
   {
    "id": "rsna-radiology-diferenciacao-entre-leiomiossarcoma-e-leiomio",
@@ -732,6 +771,19 @@
    "url": "https://doi.org/10.1002/uog.27560",
    "resumo": "Consenso multissocietário sobre US transvaginal e RM no mapeamento da endometriose profunda: terminologia comum entre os métodos e sítios que devem ser descritos.",
    "adicionado": "2026-11-27"
+  },
+  {
+   "id": "revisao-independente-o-rads-mri-2024",
+   "titulo": "O-RADS MRI risk stratification system: pearls and pitfalls",
+   "sociedade": "Revisão independente",
+   "revista": "Insights into Imaging",
+   "ano": 2024,
+   "tipo": "Léxico/RADS",
+   "categoria": "Pelve feminina",
+   "tema": "O-RADS MRI",
+   "url": "https://doi.org/10.1186/s13244-023-01577-5",
+   "resumo": "Revisão da aplicação do escore O-RADS MRI (1-5) para massas anexiais, que depende de T2, difusão e contraste dinâmico para categorizar componentes sólidos.",
+   "adicionado": "2026-12-16"
   },
   {
    "id": "comparacao-das-diretrizes-sobre-acretismo-placentario-2024",
