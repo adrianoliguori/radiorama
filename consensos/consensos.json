@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-17",
  "categorias": [
   "Neurorradiologia",
   "Cabeça e pescoço",
@@ -32,6 +32,19 @@
  ],
  "itens": [
   {
+   "id": "esmo-tratamento-sistemico-do-cpnpc-metastatico-com-alteracao",
+   "titulo": "Updated treatment recommendations for systemic treatment: from the ESMO oncogene-addicted metastatic non-small-cell lung cancer Living Guideline",
+   "sociedade": "ESMO",
+   "revista": "Annals of Oncology",
+   "ano": 2026,
+   "tipo": "Diretriz",
+   "categoria": "Tórax",
+   "tema": "Tratamento sistêmico do CPNPC metastático com alteração driver",
+   "url": "https://doi.org/10.1016/j.annonc.2026.10.1291",
+   "resumo": "Atualização da living guideline da ESMO sobre tratamento sistêmico do CPNPC metastático com alteração driver (EGFR, ALK, ROS1 e outras); útil para contextualizar a avaliação de resposta por imagem em pacientes sob terapia-alvo.",
+   "adicionado": "2026-12-17"
+  },
+  {
    "id": "ajr-expert-panel-rm-pulmonar-2025",
    "titulo": "Lung MRI: Indications, Capabilities, and Techniques-AJR Expert Panel Narrative Review",
    "sociedade": "AJR Expert Panel",
@@ -56,6 +69,19 @@
    "url": "https://doi.org/10.1016/j.chest.2023.10.028",
    "resumo": "Atualiza as categorias e a conduta de nódulos no rastreamento por TC de baixa dose, com orientação para cistos atípicos, nódulos justapleurais e de via aérea, achados infecciosos e conduta escalonada.",
    "adicionado": "2026-12-16"
+  },
+  {
+   "id": "esmo-diagnostico-tratamento-e-seguimento-do-cancer-de-mama-i",
+   "titulo": "Early breast cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+   "sociedade": "ESMO",
+   "revista": "Annals of Oncology",
+   "ano": 2024,
+   "tipo": "Diretriz",
+   "categoria": "Mama",
+   "tema": "Diagnóstico, tratamento e seguimento do câncer de mama inicial",
+   "url": "https://doi.org/10.1016/j.annonc.2023.11.016",
+   "resumo": "Diretriz da ESMO para o câncer de mama inicial; o estadiamento sistêmico por imagem é reservado à doença de maior risco, não sendo rotina no estádio inicial assintomático.",
+   "adicionado": "2026-12-17"
   },
   {
    "id": "eanm-snmmi-endossado-por-acr-esso-estro-eusobi-esr-eusoma-fd",
