@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-18",
  "categorias": [
   "Neurorradiologia",
   "Cabeça e pescoço",
@@ -264,6 +264,19 @@
    "url": "https://doi.org/10.1016/j.cgh.2026.07.013",
    "resumo": "Vigilância após papilectomia; na imagem, avaliar dilatação biliopancreática, extensão intraductal e sinais de recidiva ou lesão residual.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "cistos-pancreaticos-ipmn-2025",
+   "titulo": "Exploring the new Kyoto guidelines for managing pancreatic cysts: an overview and comparison with previous guidelines",
+   "sociedade": "—",
+   "revista": "Abdominal Radiology",
+   "ano": 2025,
+   "tipo": "Revisão",
+   "categoria": "Pâncreas e papila",
+   "tema": "Cistos pancreáticos / IPMN",
+   "url": "https://doi.org/10.1007/s00261-024-04665-2",
+   "resumo": "Revisão voltada a radiologistas que resume as mudanças das diretrizes de Kyoto (2024) em relação a Fukuoka e a outras diretrizes, destacando o que descrever na RM: tamanho e crescimento do cisto, nódulo mural, calibre do ducto principal e intervalos de vigilância.",
+   "adicionado": "2026-12-18"
   },
   {
    "id": "american-society-for-gastrointestinal-endoscopy-asge-pancrea",
