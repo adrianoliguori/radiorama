@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18",
+ "atualizado": "2026-12-19",
  "categorias": [
   "Neurorradiologia",
   "Cabeça e pescoço",
@@ -108,6 +108,19 @@
    "url": "https://doi.org/10.1055/a-2921-6492",
    "resumo": "Orienta a drenagem conforme a etiologia da estenose (pós-colecistectomia, pós-transplante, pancreatite crônica, CEP, maligna distal) e desaconselha prótese metálica não recoberta antes de confirmar a etiologia; o laudo deve definir nível, extensão e causa provável da estenose.",
    "adicionado": "2026-12-06"
+  },
+  {
+   "id": "carcinoma-hepatocelular-avaliacao-de-resposta-2026",
+   "titulo": "Response Assessment in Hepatocellular Carcinoma: A Primer for Radiologists",
+   "sociedade": "—",
+   "revista": "J Comput Assist Tomogr",
+   "ano": 2026,
+   "tipo": "Revisão",
+   "categoria": "Fígado e vias biliares",
+   "tema": "Carcinoma hepatocelular — avaliação de resposta",
+   "url": "https://doi.org/10.1097/RCT.0000000000001789",
+   "resumo": "Compara RECIST, mRECIST, EASL e LI-RADS TR na avaliação de resposta do CHC a terapias sistêmicas e locorregionais.",
+   "adicionado": "2026-12-19"
   },
   {
    "id": "ahpba-metastases-hepaticas-colorretais-ressecabilidade-2025",
@@ -264,6 +277,19 @@
    "url": "https://doi.org/10.1016/j.cgh.2026.07.013",
    "resumo": "Vigilância após papilectomia; na imagem, avaliar dilatação biliopancreática, extensão intraductal e sinais de recidiva ou lesão residual.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "epc-apa-easd-easl-esgar-esge-iap-ueg-e-outras-pancreas-gordu",
+   "titulo": "International Multidisciplinary Consensus Report on Definitions, Diagnostic Criteria, and Management of Fatty Pancreas",
+   "sociedade": "EPC, APA, EASD, EASL, ESGAR, ESGE, IAP, UEG e outras",
+   "revista": "United European Gastroenterol J",
+   "ano": 2026,
+   "tipo": "Consenso",
+   "categoria": "Pâncreas e papila",
+   "tema": "Pâncreas gorduroso / lipossubstituição",
+   "url": "https://doi.org/10.1002/ueg2.70185",
+   "resumo": "Padroniza a definição, os critérios diagnósticos e a terminologia do pâncreas gorduroso nos métodos de imagem.",
+   "adicionado": "2026-12-19"
   },
   {
    "id": "cistos-pancreaticos-ipmn-2025",
@@ -617,6 +643,19 @@
    "adicionado": "2026-12-10"
   },
   {
+   "id": "estadiamento-t-extensao-extraprostatica-2025",
+   "titulo": "Radiological T-staging in prostate cancer: Towards a universal MRI-based scoring system",
+   "sociedade": "—",
+   "revista": "Eur J Radiol",
+   "ano": 2025,
+   "tipo": "Revisão",
+   "categoria": "Próstata",
+   "tema": "Estadiamento T / extensão extraprostática",
+   "url": "https://doi.org/10.1016/j.ejrad.2025.112363",
+   "resumo": "Revisa os critérios de extensão extraprostática na RM e propõe um escore padronizado que privilegia a especificidade no estadiamento T.",
+   "adicionado": "2026-12-19"
+  },
+  {
    "id": "eau-eanm-estro-esur-isup-siog-rastreamento-diagnostico-e-tra",
    "titulo": "EAU-EANM-ESTRO-ESUR-ISUP-SIOG Guidelines on Prostate Cancer-2024 Update. Part I: Screening, Diagnosis, and Local Treatment with Curative Intent",
    "sociedade": "EAU, EANM, ESTRO, ESUR, ISUP, SIOG",
@@ -810,6 +849,19 @@
    "url": "https://doi.org/10.1002/uog.27560",
    "resumo": "Consenso multissocietário sobre US transvaginal e RM no mapeamento da endometriose profunda: terminologia comum entre os métodos e sítios que devem ser descritos.",
    "adicionado": "2026-11-27"
+  },
+  {
+   "id": "consenso-internacional-multissocietario-endometriose-profund",
+   "titulo": "Non-invasive imaging techniques for diagnosis of pelvic deep endometriosis and endometriosis classification systems: an International Consensus Statement",
+   "sociedade": "Consenso internacional multissocietário",
+   "revista": "Eur J Radiol",
+   "ano": 2024,
+   "tipo": "Consenso",
+   "categoria": "Pelve feminina",
+   "tema": "Endometriose profunda",
+   "url": "https://doi.org/10.1016/j.ejrad.2024.111450",
+   "resumo": "Recomenda US transvaginal e RM para o diagnóstico de endometriose profunda e a descrição dos achados por sistemas de classificação padronizados.",
+   "adicionado": "2026-12-19"
   },
   {
    "id": "revisao-independente-o-rads-mri-2024",
