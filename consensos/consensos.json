@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19",
+ "atualizado": "2026-12-21",
  "categorias": [
   "Neurorradiologia",
   "Cabeça e pescoço",
@@ -355,6 +355,32 @@
    "url": "https://doi.org/10.1016/j.pan.2023.12.009",
    "resumo": "Revisa estigmas de alto risco e características preocupantes (incluindo crescimento do cisto e dilatação do ducto) e os intervalos de vigilância; medir cisto, ducto pancreático principal, nódulo mural e comunicação ductal.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "estadiamento-radiologico-do-adenocarcinoma-ductal-de-pancrea",
+   "titulo": "Pancreatic ductal adenocarcinoma staging: a narrative review of radiologic techniques and advances",
+   "sociedade": "—",
+   "revista": "Int J Surg",
+   "ano": 2024,
+   "tipo": "Revisão",
+   "categoria": "Pâncreas e papila",
+   "tema": "Estadiamento radiológico do adenocarcinoma ductal de pâncreas",
+   "url": "https://doi.org/10.1097/JS9.0000000000000899",
+   "resumo": "Revisa as técnicas de estadiamento por imagem do adenocarcinoma de pâncreas, com ressecabilidade definida pelo envolvimento arterial e venoso, a RM como método de resolução de problemas e as limitações para metástases hepáticas pequenas e linfonodos.",
+   "adicionado": "2026-12-21"
+  },
+  {
+   "id": "rediscover-consenso-internacional-adenocarcinoma-de-pancreas",
+   "titulo": "REDISCOVER International Guidelines on the Perioperative Care of Surgical Patients With Borderline-resectable and Locally Advanced Pancreatic Cancer",
+   "sociedade": "REDISCOVER (consenso internacional)",
+   "revista": "Ann Surg",
+   "ano": 2024,
+   "tipo": "Diretriz",
+   "categoria": "Pâncreas e papila",
+   "tema": "Adenocarcinoma de pâncreas borderline/localmente avançado",
+   "url": "https://doi.org/10.1097/SLA.0000000000006248",
+   "resumo": "Diretriz por consenso Delphi sobre estadiamento, seleção para cirurgia e cuidado perioperatório do adenocarcinoma de pâncreas borderline e localmente avançado; reforça a descrição detalhada do envolvimento arterial e venoso no laudo.",
+   "adicionado": "2026-12-21"
   },
   {
    "id": "enets-tumor-neuroendocrino-pancreatico-2023",
