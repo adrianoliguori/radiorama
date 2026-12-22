@@ -466,5 +466,312 @@
    "Discutir em reunião multidisciplinar com radiologista experiente em peritônio."
   ],
   "fonte": "Síntese em português de Vandecaveye V et al., Eur Radiol 2025;35:2712–2722. Texto completo gratuito no PubMed Central (PMC12021955)."
+ },
+ "esgar-colangite-esclerosante-primaria-protocolo-de-rm-colang": {
+  "frase": "RM com colangio-RM é o primeiro exame na suspeita de colangite esclerosante primária e o de seguimento anual. O laudo gradua a estenose por redução do calibre (75%) e deixa a CPRE fora do diagnóstico.",
+  "tabela": {
+   "titulo": "Protocolo",
+   "colunas": [
+    "Recomendação"
+   ],
+   "linhas": [
+    [
+     "Preparo",
+     "Jejum de pelo menos 4 h; antiespasmódico não é necessário. Suco de abacaxi ou mirtilo pode ajudar (concordância menor)"
+    ],
+    [
+     "Mínimo",
+     "T2 axial e coronal, T1 em fase e fora de fase ou Dixon, colangio-RM 2D ou 3D (3D de preferência) e difusão com b baixo e alto; 1,5 T ou mais"
+    ],
+    [
+     "Contraste",
+     "Para caracterizar lesão focal e parênquima; se usado, hepatobiliar de preferência (concordância menor)"
+    ],
+    [
+     "Quando",
+     "Antes de qualquer intervenção ou stent; depois, uma vez por ano"
+    ]
+   ]
+  },
+  "laudo": [
+   {
+    "grupo": "Vias biliares",
+    "itens": [
+     "Estenose: ausente ou presente, única ou múltipla, intra e/ou extra-hepática, localizada (segmentar ou lobar) ou difusa.",
+     "Alto grau: redução de calibre ≥ 75%. Baixo grau: < 75%. Medir a extensão da mais grave.",
+     "Dilatação: medir o calibre. Parede: acima de 2 mm é anormal; descrever difusão e realce.",
+     "Cálculos intraductais e alterações da vesícula."
+    ]
+   },
+   {
+    "grupo": "Fígado, baço e pâncreas",
+    "itens": [
+     "Morfologia, sinais de fibrose, nódulos e colaterais venosas.",
+     "Tamanho do baço, comparado ao anterior: aumento se associa a pior evolução.",
+     "Sinais de pancreatite autoimune: se presentes, excluir colangite por IgG4."
+    ]
+   }
+  ],
+  "armadilhas": [
+   "Preferir “estenose” e “dilatação” a “em contas” ou “árvore podada”.",
+   "Estenose benigna e colangiocarcinoma podem ser iguais na RM; correlacionar com CA 19-9 e exames anteriores.",
+   "A forma de pequenos ductos pode ter RM normal e depende de biópsia."
+  ],
+  "limites": [
+   "Painel de 12 especialistas: só 23 das 55 afirmações tiveram concordância completa.",
+   "“Estenose dominante” (< 1,5 mm no colédoco, < 1 mm nos hepáticos) teve só concordância leve.",
+   "Escores como o ANALI têm reprodutibilidade baixa a moderada; elastografia por RM, mapa T1 e radiômica ainda não são recomendados de rotina."
+  ],
+  "fonte": "Síntese em português de Ippolito D et al., Eur Radiol 2025;35:6495–6506. Texto completo gratuito no PubMed Central (PMC12417234)."
+ },
+ "esur-defecorressonancia-2026": {
+  "frase": "A defecorressonância é o exame para avaliar o assoalho pélvico por inteiro, sobretudo na doença de vários compartimentos ou após cirurgia. Só vale se houver esforço adequado, e a evacuação deve ser repetida pelo menos três vezes.",
+  "tabela": {
+   "titulo": "Graduação (abaixo da linha pubococcígea, exceto retocele)",
+   "colunas": [
+    "Grau I",
+    "Grau II",
+    "Grau III"
+   ],
+   "linhas": [
+    [
+     "Cistocele, útero ou cúpula, enterocele",
+     "Até 3 cm",
+     "3–6 cm",
+     "> 6 cm"
+    ],
+    [
+     "Retocele (abaulamento anterior)",
+     "Até 2 cm",
+     "2–4 cm",
+     "> 4 cm"
+    ]
+   ],
+   "nota": "Junção anorretal: descida patológica se > 4 cm abaixo da linha. Linha pubococcígea: da borda inferior da sínfise à última articulação coccígea."
+  },
+  "laudo": [
+   {
+    "grupo": "Descrever",
+    "itens": [
+     "Qualidade do esforço e início, velocidade e grau de esvaziamento (completo, parcial ou ausente).",
+     "Ângulo anorretal: fecha na contração e abre no esforço e na evacuação.",
+     "Retocele: tamanho e se retém gel ao final.",
+     "Intussuscepção: graus de Oxford, de I (retorretal alta) a V (prolapso externo).",
+     "Integridade dos músculos e esfíncteres em repouso: separar fraqueza muscular de defeito estrutural."
+    ]
+   },
+   {
+    "grupo": "Protocolo",
+    "itens": [
+     "Gel no reto, decúbito dorsal com joelhos elevados; gel vaginal ajuda após histerectomia; enema recomendado, não obrigatório.",
+     "T2 em 3 planos em repouso e cine sagital mediano em contração, esforço e evacuação."
+    ]
+   },
+   {
+    "grupo": "Qual exame",
+    "itens": [
+     "Defecografia por fluoroscopia: sintoma evacuatório isolado, contraindicação à RM ou RM inconclusiva.",
+     "US endoanal: preferido para esfíncteres. US transperineal: útil na triagem."
+    ]
+   }
+  ],
+  "armadilhas": [
+   "Medir bexiga e útero depois do reto vazio; antes disso, o prolapso pode não aparecer.",
+   "Não evacuar em 3 tentativas sugere dissinergia, mas pode ser constrangimento.",
+   "Descida de 1–2 cm da bexiga, retocele pequena e intussuscepção mucosa discreta podem ser normais.",
+   "A RM em decúbito pode não mostrar enterocele; se o sintoma não se explica, considerar fluoroscopia."
+  ],
+  "limites": [
+   "Não há consenso sobre o preparo intestinal.",
+   "A posição deitada não reproduz a evacuação habitual."
+  ],
+  "fonte": "Síntese em português de Abdelatty MA et al., Eur Radiol 2026;36:8422–8439. Texto completo gratuito no PubMed Central (PMC13661720)."
+ },
+ "consenso-delphi-multidisciplinar-defecorressonancia-2026": {
+  "frase": "Consenso italiano com dois modelos prontos para a defecorressonância: o que o pedido precisa informar e o que o laudo precisa conter. A conclusão deve responder à pergunta clínica, sem indicar tratamento.",
+  "tabela": {
+   "titulo": "O que entra e o que fica de fora do laudo",
+   "colunas": [
+    "Itens"
+   ],
+   "linhas": [
+    [
+     "Entra: técnica",
+     "Tipo e campo do aparelho, preparo, posição, fases, planos, contraste (tipo, volume, locais) e perda de gel no enchimento"
+    ],
+    [
+     "Entra: medidas",
+     "Ângulo anorretal em repouso, contração, esforço e evacuação; linhas H, M e O em relação à pubococcígea"
+    ],
+    [
+     "Entra: achados",
+     "Prolapso por compartimento, retocele, intussuscepção, enterocele ou sigmoidocele, dissinergia do puborretal, inércia retal, ângulo uretrovesical e lesão muscular"
+    ],
+    [
+     "Não obteve consenso",
+     "Medidas do hiato do levantador, diâmetros do reto, percentual de contraste eliminado e imagem após ida ao banheiro"
+    ],
+    [
+     "Rejeitado",
+     "Sugerir tratamento clínico ou cirúrgico (20% de concordância)"
+    ]
+   ]
+  },
+  "laudo": [
+   {
+    "grupo": "O pedido deve trazer",
+    "itens": [
+     "Pergunta diagnóstica, partos e cirurgias pélvicas.",
+     "Incontinência fecal e urinária, evacuação e micção obstruídas, dor pélvica crônica.",
+     "Prolapso conhecido ou suspeito, se possível por compartimento."
+    ]
+   },
+   {
+    "grupo": "A conclusão deve trazer",
+    "itens": [
+     "Resposta à pergunta clínica, compartimentos acometidos e alterações funcionais.",
+     "Sugestão de exame complementar, quando couber (80% de concordância)."
+    ]
+   }
+  ],
+  "armadilhas": [
+   "O modelo não prevê megarreto; se houver, descrever à parte."
+  ],
+  "limites": [
+   "Painel de 20 especialistas, todos italianos; consenso com 75% ou mais.",
+   "Os modelos ainda não foram validados na prática.",
+   "Não define pontos de corte; para graduar, ver o card da ESUR sobre assoalho pélvico."
+  ],
+  "fonte": "Síntese em português de Colarieti A et al., Radiol Med 2026;131:1774–1782. Texto completo gratuito no PubMed Central (PMC13668907)."
+ },
+ "esur-esui-qualidade-da-rm-de-prostata-2024": {
+  "frase": "O PI-QUAL v2 resume a qualidade da RM de próstata em 3 níveis e vale com ou sem contraste. T2 e difusão pesam mais. Exame inadequado (PI-QUAL 1) não deve receber PI-RADS.",
+  "tabela": {
+   "titulo": "Como chegar ao escore",
+   "colunas": [
+    "Sem contraste",
+    "Com contraste (DCE)"
+   ],
+   "linhas": [
+    [
+     "1: inadequado",
+     "T2 e/ou difusão ≤ 2/4",
+     "Igual; sobe para 2 se o DCE for bom e T2 ou difusão for 4/4"
+    ],
+    [
+     "2: aceitável",
+     "T2 e difusão com pelo menos 3/4",
+     "Igual; o DCE não muda"
+    ],
+    [
+     "3: ótimo",
+     "T2 e difusão 4/4",
+     "T2 e difusão 4/4 e DCE bom; cai para 2 se o DCE falhar"
+    ]
+   ],
+   "nota": "T2 e difusão valem até 4 pontos cada. O DCE só é positivo se cumprir os 2 critérios. A calculadora está em Classificações (/rads/#piqual)."
+  },
+  "laudo": [
+   {
+    "grupo": "Pré-requisitos técnicos",
+    "itens": [
+     "T2: cortes de 3 mm.",
+     "Difusão: ≤ 4 mm, b ≥ 1400 (adquirido ou calculado) e ADC com pelo menos 2 valores de b até 1000.",
+     "DCE: 3 mm, resolução temporal ≤ 15 s e supressão de gordura ou subtração."
+    ]
+   },
+   {
+    "grupo": "No laudo",
+    "itens": [
+     "Escore de cada sequência e o final. Exemplo: “T2 3/4, difusão 2/4, DCE +: PI-QUAL 1”.",
+     "Dizer por que a sequência ficou limitada (movimento, gás retal, prótese)."
+    ]
+   }
+  ],
+  "armadilhas": [
+   "Não somar os pontos (como 5/8): uma sequência ruim já define o resultado sem contraste.",
+   "PI-RADS 3 não deve ser usado para exame inadequado.",
+   "PI-QUAL 2 não obriga a repetir; repetir se a dúvida diagnóstica continuar."
+  ],
+  "limites": [
+   "Concordância entre leitores de 61% no teste inicial, com 50 exames.",
+   "O escore informa a decisão, não a determina: lesão grande pode ser vista mesmo em exame ruim."
+  ],
+  "fonte": "Síntese em português de de Rooij M et al., Eur Radiol 2024;34:7068–7079. Texto completo gratuito no PubMed Central (PMC11519155)."
+ },
+ "revisao-independente-o-rads-mri-2024": {
+  "frase": "O erro mais comum no O-RADS RM é chamar de tecido sólido o que não é. Primeiro confirme a origem anexial, depois se há tecido sólido com realce, e só então analise a curva.",
+  "tabela": {
+   "titulo": "Escore e risco de malignidade",
+   "colunas": [
+    "Risco",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "1",
+     "Normal",
+     "Ovário normal; folículo, corpo lúteo ou cisto hemorrágico ≤ 3 cm na pré-menopausa"
+    ],
+    [
+     "2",
+     "< 0,5%",
+     "Cisto unilocular simples ou endometrioma sem tecido sólido; lesão com gordura; sólido todo escuro em T2 e difusão; hidrossalpinge simples; cisto paraovariano"
+    ],
+    [
+     "3",
+     "Cerca de 5%",
+     "Cisto unilocular proteico, hemorrágico ou mucinoso com realce liso da parede; multilocular sem tecido sólido; tecido sólido com curva de baixo risco"
+    ],
+    [
+     "4",
+     "Cerca de 50%",
+     "Tecido sólido com curva intermediária; gordura com grande tecido sólido que realça"
+    ],
+    [
+     "5",
+     "Cerca de 90%",
+     "Tecido sólido com curva de alto risco; nodularidade peritoneal ou omental"
+    ]
+   ],
+   "nota": "Escore 0: avaliação incompleta."
+  },
+  "laudo": [
+   {
+    "grupo": "É tecido sólido (precisa realçar)",
+    "itens": [
+     "Projeção papilar, nódulo mural (> 3 mm), septo ou parede irregular e porção sólida maior."
+    ]
+   },
+   {
+    "grupo": "Não é tecido sólido",
+    "itens": [
+     "Coágulo, debris, gordura e cabelo.",
+     "Nódulo de Rokitansky, pregas da trompa e fímbria.",
+     "Parede ou septo liso, mesmo com realce; parênquima ovariano normal."
+    ]
+   },
+   {
+    "grupo": "Curvas (comparar com o miométrio externo)",
+    "itens": [
+     "Baixo risco: sobe aos poucos, sem ombro nem platô.",
+     "Intermediária: tem ombro e platô, com subida menos íngreme que a do miométrio.",
+     "Alto risco: subida mais íngreme que a do miométrio.",
+     "Sem DCE: comparar realce em 30–40 s. Até o do miométrio é 4; acima, 5."
+    ]
+   }
+  ],
+  "armadilhas": [
+   "Escuro em T2 e difusão só é escore 2 se a lesão sólida for toda homogênea.",
+   "Não usar o valor de ADC para classificar.",
+   "Não traçar curva em Rokitansky, torção, struma ovarii ou prega tubária inflamada.",
+   "Ovário normal do mesmo lado afasta origem anexial; sinal do bico sugere ovário, e sinal da garra ou vasos em ponte sugerem útero."
+  ],
+  "limites": [
+   "É revisão de especialistas, não o documento oficial do ACR.",
+   "Em um estudo com 1.502 lesões, 9,2% foram mal classificadas, a maioria por erro no tecido sólido.",
+   "Sem útero, fica difícil separar curva intermediária de alto risco."
+  ],
+  "fonte": "Síntese em português de Nougaret S et al., Insights Imaging 2024;15:45. Texto completo gratuito no PubMed Central (PMC10866854)."
  }
 }
