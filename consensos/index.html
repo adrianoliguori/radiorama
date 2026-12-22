@@ -64,6 +64,25 @@ h2.cat .n{font-weight:400;text-transform:none;letter-spacing:0}
 .tema{font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;border:1px solid var(--line);color:var(--ink)}
 .novo{font-size:12px;font-weight:700;color:var(--ok)}
 .item p{margin:0;font-size:16px}
+.item.tem{cursor:pointer}
+.item h3 button{all:unset;cursor:pointer;color:inherit}
+.item h3 button:hover{text-decoration:underline}
+.item h3 button:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.acoes{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:8px;font-size:15px;font-weight:700}
+.acoes a{color:var(--teal);text-decoration:none;padding:6px 0}.acoes a:hover{text-decoration:underline}
+.acoes button{font:inherit;color:var(--teal);background:none;border:0;padding:6px 0;cursor:pointer}
+.res{cursor:auto;border-top:1px solid var(--line);margin-top:8px;padding-top:14px}
+.res h4{margin:20px 0 6px;font-size:16px}
+.res h5{margin:12px 0 4px;font-size:15px;color:var(--muted)}
+.item .res .frase{font-size:17px;font-weight:700}
+.res ul{margin:0;padding-left:20px;font-size:16px}.res li{margin:0 0 5px}
+.res table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.4}
+.res th,.res td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}
+.res thead th{color:var(--muted)}
+.item .res .nota{font-size:14px;color:var(--muted);margin-top:10px}.res .nota a{color:inherit}
+@media (max-width:600px){.res table,.res tbody,.res tr,.res td,.res tbody th{display:block}.res thead{display:none}
+  .res tr{border-bottom:1px solid var(--line);padding:8px 0}.res tbody th,.res td{border:0;padding:2px 0}
+  .res td::before{content:attr(data-l) ": ";font-weight:700;color:var(--muted)}}
 .empty{color:var(--muted);padding:28px 0}
 footer{margin:40px 0 28px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
 footer p{margin:0 0 6px}
@@ -102,13 +121,32 @@ const COR={"Consenso":"var(--gado)","Diretriz":"var(--teal)","Recomendações":"
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-let DATA=null,cat='';
+let DATA=null,RES={},cat='';
+const abertos=new Set();
 
 function hi(txt,q){
   const t=esc(txt);if(!q)return t;
   const n=norm(txt),i=n.indexOf(q);if(i<0)return t;
   // destaca a primeira ocorrência (mesmo comprimento após normalizar)
   return esc(txt.slice(0,i))+'<mark>'+esc(txt.slice(i,i+q.length))+'</mark>'+esc(txt.slice(i+q.length));
+}
+const lista=a=>'<ul>'+a.map(t=>`<li>${esc(t)}</li>`).join('')+'</ul>';
+function painel(r){
+  const t=r.tabela;let h=`<p class="frase">${esc(r.frase)}</p>`;
+  if(t)h+=`<h4>${esc(t.titulo)}</h4><table><thead><tr><td></td>${t.colunas.map(c=>`<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>`+
+    t.linhas.map(l=>`<tr><th scope="row">${esc(l[0])}</th>${l.slice(1).map((c,i)=>`<td data-l="${esc(t.colunas[i])}">${esc(c)}</td>`).join('')}</tr>`).join('')+
+    `</tbody></table>${t.nota?`<p class="nota">${esc(t.nota)}</p>`:''}`;
+  if(r.laudo)h+='<h4>O que muda no laudo</h4>'+r.laudo.map(g=>(g.grupo?`<h5>${esc(g.grupo)}</h5>`:'')+lista(g.itens)).join('');
+  if(r.armadilhas)h+='<h4>Armadilhas</h4>'+lista(r.armadilhas);
+  if(r.limites)h+='<h4>Limites</h4>'+lista(r.limites);
+  return h+`<p class="nota">${esc(r.fonte)}${r.licenca?` <a href="${esc(r.licenca)}" target="_blank" rel="noopener">Licença</a>.`:''}</p>`;
+}
+function alternar(id){
+  const li=[...document.querySelectorAll('.item.tem')].find(x=>x.dataset.id===id);if(!li)return;
+  const ab=!abertos.has(id);ab?abertos.add(id):abertos.delete(id);
+  li.querySelector('.res').hidden=!ab;
+  li.querySelectorAll('[aria-expanded]').forEach(b=>b.setAttribute('aria-expanded',ab));
+  li.querySelector('.acoes button').textContent=ab?'Fechar resumo':'Ver resumo';
 }
 function recente(d){const t=Date.parse(d);return t&&(Date.now()-t)<14*864e5}
 
@@ -125,12 +163,14 @@ function render(){
   let html='';
   for(const c of DATA.categorias){
     const g=vis.filter(it=>it.categoria===c);if(!g.length)continue;
-    html+=`<h2 class="cat" id="${slug(c)}">${esc(c)} <span class="n">· ${g.length}</span></h2><ul class="list">`+g.map(it=>`
-      <li class="item" style="--c:${COR[it.tipo]||'var(--line)'}">
-        <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${hi(it.titulo,q)}</a></h3>
+    html+=`<h2 class="cat" id="${slug(c)}">${esc(c)} <span class="n">· ${g.length}</span></h2><ul class="list">`+g.map(it=>{const r=Object.hasOwn(RES,it.id)?RES[it.id]:null,ab=abertos.has(it.id);return `
+      <li class="item${r?' tem':''}" data-id="${esc(it.id)}" style="--c:${COR[it.tipo]||'var(--line)'}">
+        <h3>${r?`<button type="button" aria-expanded="${ab}">${hi(it.titulo,q)}</button>`:`<a href="${esc(it.url)}" target="_blank" rel="noopener">${hi(it.titulo,q)}</a>`}</h3>
         <div class="meta"><span class="badge">${esc(it.tipo)}</span><span>${hi(it.sociedade,q)} · ${esc(it.revista)} · ${it.ano}</span><span class="tema">${hi(it.tema,q)}</span>${recente(it.adicionado)?'<span class="novo">novo</span>':''}</div>
-        <p>${hi(it.resumo,q)}</p>
-      </li>`).join('')+'</ul>';
+        <p>${hi(it.resumo,q)}</p>${r?`
+        <div class="acoes"><button type="button" aria-expanded="${ab}">${ab?'Fechar resumo':'Ver resumo'}</button><a href="${esc(it.url)}" target="_blank" rel="noopener">Abrir artigo ↗</a></div>
+        <div class="res"${ab?'':' hidden'}>${painel(r)}</div>`:''}
+      </li>`}).join('')+'</ul>';
   }
   $('out').innerHTML=html;
 }
@@ -138,12 +178,16 @@ function render(){
 $('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;
   try{history.replaceState(null,'',cat?'#'+slug(cat):location.pathname)}catch(_){}
   render();});
+$('out').addEventListener('click',e=>{const li=e.target.closest('.item.tem');
+  if(!li||e.target.closest('a,.res')||String(getSelection()))return;alternar(li.dataset.id);});
 $('q').addEventListener('input',()=>{if(cat){cat='';try{history.replaceState(null,'',location.pathname)}catch(_){}}render();});
 window.addEventListener('hashchange',()=>{if(!DATA)return;const h=location.hash.slice(1);cat=DATA.categorias.find(c=>slug(c)===h)||'';render();});
 $('tipo').addEventListener('change',render);
 
-fetch('consensos.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  DATA=d;
+// resumos são opcionais: se falharem, a lista continua funcionando
+const resumos=fetch('resumos.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
+fetch('consensos.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(async d=>{
+  RES=await resumos;DATA=d;
   const h=location.hash.slice(1);cat=d.categorias.find(c=>slug(c)===h)||'';
   $('tipo').innerHTML+=d.tipos.filter(t=>d.itens.some(i=>i.tipo===t)).map(t=>`<option>${esc(t)}</option>`).join('');
   const dt=d.atualizado.split('-').reverse().join('/');

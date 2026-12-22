@@ -1,0 +1,49 @@
+{
+ "esur-cancer-de-colo-e-endometrio-estadiamento-por-rm-2026": {
+  "frase": "A RM é o método de escolha para estadiar câncer de colo e de endométrio e para caracterizar lesão miometrial indeterminada, com protocolo próprio para cada pergunta: o contraste é opcional no colo e recomendado no endométrio.",
+  "tabela": {
+   "titulo": "Protocolo por indicação",
+   "colunas": ["Colo", "Endométrio", "Lesão miometrial"],
+   "linhas": [
+    ["T2", "Sagital + axial oblíquo perpendicular ao colo, ≤ 4 mm, sem saturação de gordura", "Sagital + axial oblíquo perpendicular à cavidade, ≤ 4 mm, sem saturação de gordura", "Sagital + axial ou axial oblíquo do útero"],
+    ["Difusão", "b 0–50 e 800–1000, no plano do T2 oblíquo", "b 0 e 800–1000, no plano do T2 oblíquo", "b 0 e 800–1000"],
+    ["Contraste", "Opcional", "Recomendado: 30–60 s (invasão superficial), 2 min 30 s (invasão profunda) e 4–5 min (estroma cervical; pode ser omitida)", "Recomendado em lesão atípica ou de crescimento rápido"],
+    ["Cobertura extra", "T2 e difusão dos hilos renais à sínfise", "T2 dos hilos renais à sínfise; difusão do abdome opcional se alto risco", "T2 rápido do abdome superior se mioma volumoso ou suspeita de disseminação"]
+   ],
+   "nota": "Preparo nas três: jejum de 3–6 h, bexiga moderadamente cheia e antiperistáltico; gel vaginal opcional; sem agendar pelo ciclo. T1 axial com e sem saturação de gordura em todas."
+  },
+  "laudo": [
+   {"grupo": "Colo", "itens": [
+    "Maior dimensão, que define o IB: IB1 ≤ 2 cm, IB2 > 2–4 cm, IB3 > 4 cm.",
+    "Distância do tumor ao orifício interno. Preservação da fertilidade: em geral ≤ 2 cm, distância ≥ 1 cm e doença restrita ao colo.",
+    "Paramétrio: anel estromal hipointenso preservado afasta invasão. Acometimento de toda a espessura do estroma, isolado, não basta; é preciso projeção espiculada ou nodular.",
+    "Vagina: terço inferior já é IIIA. No sagital, a linha na altura do colo vesical separa os dois terços superiores do inferior.",
+    "Hidronefrose, parede pélvica e linfonodos (eixo curto ≥ 10 mm, forma, contorno e sinal)."
+   ]},
+   {"grupo": "Endométrio", "itens": [
+    "Invasão miometrial: ausente, < 50% ou ≥ 50%. Realce subendometrial íntegro na fase precoce afasta invasão, mas só aparece em 10–60% dos casos.",
+    "Estroma cervical: diferenciar invasão (estádio II) de simples protrusão pelo canal, em que a interface permanece lisa.",
+    "Peritônio: implante só na pelve é IIIB2; no abdome, IVB.",
+    "Linfonodo pélvico ou para-aórtico é IIIC; acima dos vasos renais, IVB.",
+    "Sem gadolínio: usar T2 e difusão, com menor confiança para excluir invasão superficial."
+   ]},
+   {"grupo": "Lesão miometrial: sinais a favor de leiomiossarcoma", "itens": [
+    "Margem irregular, T2 acima do músculo esquelético, hipersinal em T1 (hemorragia) e necrose central.",
+    "Difusão com sinal igual ou maior que o do endométrio ou dos linfonodos, com ADC baixo."
+   ]}
+  ],
+  "armadilhas": [
+   "Perda do plano gorduroso com bexiga ou reto não é invasão: é preciso alcançar a mucosa ou a luz.",
+   "Edema bolhoso da bexiga pode ser inflamatório.",
+   "Adenocarcinoma mucinoso ou do tipo gástrico pode restringir pouco ou nada.",
+   "No endométrio, adenomiose, miomas e tumor cornual atrapalham a medida da invasão e devem ser citados."
+  ],
+  "limites": [
+   "Evidência alta: tamanho, distância ao orifício interno e paramétrio no colo; invasão miometrial e cervical no endométrio; lesão miometrial indeterminada. Moderada: seleção para preservar fertilidade e definição da origem do tumor.",
+   "Linfonodo: a RM tem sensibilidade moderada e alta especificidade. PET é recomendado no câncer de colo > 4 cm ou em estádio mais alto.",
+   "ADC < 0,9 × 10⁻³ mm²/s para sarcoma vem de um único estudo citado no artigo."
+  ],
+  "fonte": "Síntese em português de Ninkova RV et al., Eur Radiol 2026;36:8409–8421, artigo aberto (CC BY 4.0).",
+  "licenca": "https://creativecommons.org/licenses/by/4.0/"
+ }
+}
