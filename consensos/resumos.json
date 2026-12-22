@@ -53,7 +53,7 @@
      "Invasão miometrial: ausente, < 50% ou ≥ 50%. Realce subendometrial íntegro na fase precoce afasta invasão, mas só aparece em 10–60% dos casos.",
      "Estroma cervical: diferenciar invasão (estádio II) de simples protrusão pelo canal, em que a interface permanece lisa.",
      "Peritônio: implante só na pelve é IIIB2; no abdome, IVB.",
-     "Linfonodo pélvico ou para-aórtico é IIIC; acima dos vasos renais, IVB.",
+     "Linfonodo pélvico ou para-aórtico é IIIC; acima dos vasos renais, IVC (o artigo escreve IVB, mas o FIGO 2023 original define IVC).",
      "Sem gadolínio: usar T2 e difusão, com menor confiança para excluir invasão superficial."
     ]
    },
@@ -773,5 +773,82 @@
    "Sem útero, fica difícil separar curva intermediária de alto risco."
   ],
   "fonte": "Síntese em português de Nougaret S et al., Insights Imaging 2024;15:45. Texto completo gratuito no PubMed Central (PMC10866854)."
+ },
+ "esgo-estro-esp-carcinoma-de-endometrio-2025": {
+  "frase": "O risco e o tratamento do câncer de endométrio passam a depender da extensão anatômica (FIGO 2023) somada à biologia do tumor. A imagem informa a extensão; o estádio final depende também da histologia, da invasão linfovascular e do perfil molecular.",
+  "tabela": {
+   "titulo": "O que se vê na imagem e o estádio FIGO 2023",
+   "colunas": [
+    "Estádio"
+   ],
+   "linhas": [
+    [
+     "Restrito ao endométrio ou pólipo",
+     "IA1; IC se histologia de alto grau"
+    ],
+    [
+     "Invasão miometrial < 50%",
+     "IA2; IIC se alto grau"
+    ],
+    [
+     "Invasão miometrial ≥ 50%",
+     "IB; IIC se alto grau"
+    ],
+    [
+     "Estroma cervical",
+     "IIA; IIC se alto grau"
+    ],
+    [
+     "Ovário ou trompa / serosa uterina",
+     "IIIA1 / IIIA2 (há exceção para doença inicial de baixo grau em útero e ovário: IA3)"
+    ],
+    [
+     "Vagina ou paramétrio / peritônio pélvico",
+     "IIIB1 / IIIB2"
+    ],
+    [
+     "Linfonodo pélvico / para-aórtico até os vasos renais",
+     "IIIC1 / IIIC2"
+    ],
+    [
+     "Mucosa da bexiga ou do intestino",
+     "IVA"
+    ],
+    [
+     "Peritônio além da pelve / metástase a distância",
+     "IVB / IVC"
+    ]
+   ],
+   "nota": "Invasão linfovascular substancial leva a IIB no baixo grau, mas é dado da patologia. Em tumor nos estádios I e II, mutação POLE reclassifica para IAm; p53 anormal com invasão miometrial, para IICm."
+  },
+  "laudo": [
+   {
+    "grupo": "O que pesa na conduta",
+    "itens": [
+     "Profundidade da invasão miometrial e estroma cervical, que entram no grupo de risco.",
+     "Doença fora do útero: contraindicação relativa à via minimamente invasiva (linfonodo isolado não conta).",
+     "Linfonodos suspeitos: na doença avançada, só eles são ressecados, sem linfadenectomia sistemática.",
+     "Doença avançada: apontar o que impediria a ressecção macroscópica completa.",
+     "Recidiva: número e regiões das lesões. De 1 a 5 metástases em até 3 regiões é oligometastática e pode receber tratamento local."
+    ]
+   },
+   {
+    "grupo": "Contexto para o radiologista",
+    "itens": [
+     "Linfonodo sentinela é recomendado em toda doença presumida restrita ao útero.",
+     "Síndrome de Lynch: considerar US transvaginal anual e biópsia a cada 1–2 anos até a histerectomia, em geral a partir dos 30 anos."
+    ]
+   }
+  ],
+  "armadilhas": [
+   "Não fechar o estádio FIGO 2023 só pela imagem: o mesmo achado muda de estádio conforme o grau e o perfil molecular.",
+   "Volume de metástase linfonodal (micro ou macro) é definição da patologia."
+  ],
+  "limites": [
+   "O texto principal não traz protocolo de imagem nem calendário de exames no seguimento; para a RM, ver o card da ESUR sobre câncer uterino.",
+   "O apêndice, com algoritmos e detalhes, não foi lido para esta síntese; ele foi corrigido em outubro de 2026.",
+   "Preservação da fertilidade fica em outra diretriz (ESGO/ESHRE/ESGE)."
+  ],
+  "fonte": "Síntese em português, com palavras próprias, de Concin N et al., Lancet Oncol 2025;26:e423–e435. Artigo de acesso por assinatura."
  }
 }
