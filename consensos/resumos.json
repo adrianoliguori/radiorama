@@ -3,34 +3,67 @@
   "frase": "A RM é o método de escolha para estadiar câncer de colo e de endométrio e para caracterizar lesão miometrial indeterminada, com protocolo próprio para cada pergunta: o contraste é opcional no colo e recomendado no endométrio.",
   "tabela": {
    "titulo": "Protocolo por indicação",
-   "colunas": ["Colo", "Endométrio", "Lesão miometrial"],
+   "colunas": [
+    "Colo",
+    "Endométrio",
+    "Lesão miometrial"
+   ],
    "linhas": [
-    ["T2", "Sagital + axial oblíquo perpendicular ao colo, ≤ 4 mm, sem saturação de gordura", "Sagital + axial oblíquo perpendicular à cavidade, ≤ 4 mm, sem saturação de gordura", "Sagital + axial ou axial oblíquo do útero"],
-    ["Difusão", "b 0–50 e 800–1000, no plano do T2 oblíquo", "b 0 e 800–1000, no plano do T2 oblíquo", "b 0 e 800–1000"],
-    ["Contraste", "Opcional", "Recomendado: 30–60 s (invasão superficial), 2 min 30 s (invasão profunda) e 4–5 min (estroma cervical; pode ser omitida)", "Recomendado em lesão atípica ou de crescimento rápido"],
-    ["Cobertura extra", "T2 e difusão dos hilos renais à sínfise", "T2 dos hilos renais à sínfise; difusão do abdome opcional se alto risco", "T2 rápido do abdome superior se mioma volumoso ou suspeita de disseminação"]
+    [
+     "T2",
+     "Sagital + axial oblíquo perpendicular ao colo, ≤ 4 mm, sem saturação de gordura",
+     "Sagital + axial oblíquo perpendicular à cavidade, ≤ 4 mm, sem saturação de gordura",
+     "Sagital + axial ou axial oblíquo do útero"
+    ],
+    [
+     "Difusão",
+     "b 0–50 e 800–1000, no plano do T2 oblíquo",
+     "b 0 e 800–1000, no plano do T2 oblíquo",
+     "b 0 e 800–1000"
+    ],
+    [
+     "Contraste",
+     "Opcional",
+     "Recomendado: 30–60 s (invasão superficial), 2 min 30 s (invasão profunda) e 4–5 min (estroma cervical; pode ser omitida)",
+     "Recomendado em lesão atípica ou de crescimento rápido"
+    ],
+    [
+     "Cobertura extra",
+     "T2 e difusão dos hilos renais à sínfise",
+     "T2 dos hilos renais à sínfise; difusão do abdome opcional se alto risco",
+     "T2 rápido do abdome superior se mioma volumoso ou suspeita de disseminação"
+    ]
    ],
    "nota": "Preparo nas três: jejum de 3–6 h, bexiga moderadamente cheia e antiperistáltico; gel vaginal opcional; sem agendar pelo ciclo. T1 axial com e sem saturação de gordura em todas."
   },
   "laudo": [
-   {"grupo": "Colo", "itens": [
-    "Maior dimensão, que define o IB: IB1 ≤ 2 cm, IB2 > 2–4 cm, IB3 > 4 cm.",
-    "Distância do tumor ao orifício interno. Preservação da fertilidade: em geral ≤ 2 cm, distância ≥ 1 cm e doença restrita ao colo.",
-    "Paramétrio: anel estromal hipointenso preservado afasta invasão. Acometimento de toda a espessura do estroma, isolado, não basta; é preciso projeção espiculada ou nodular.",
-    "Vagina: terço inferior já é IIIA. No sagital, a linha na altura do colo vesical separa os dois terços superiores do inferior.",
-    "Hidronefrose, parede pélvica e linfonodos (eixo curto ≥ 10 mm, forma, contorno e sinal)."
-   ]},
-   {"grupo": "Endométrio", "itens": [
-    "Invasão miometrial: ausente, < 50% ou ≥ 50%. Realce subendometrial íntegro na fase precoce afasta invasão, mas só aparece em 10–60% dos casos.",
-    "Estroma cervical: diferenciar invasão (estádio II) de simples protrusão pelo canal, em que a interface permanece lisa.",
-    "Peritônio: implante só na pelve é IIIB2; no abdome, IVB.",
-    "Linfonodo pélvico ou para-aórtico é IIIC; acima dos vasos renais, IVB.",
-    "Sem gadolínio: usar T2 e difusão, com menor confiança para excluir invasão superficial."
-   ]},
-   {"grupo": "Lesão miometrial: sinais a favor de leiomiossarcoma", "itens": [
-    "Margem irregular, T2 acima do músculo esquelético, hipersinal em T1 (hemorragia) e necrose central.",
-    "Difusão com sinal igual ou maior que o do endométrio ou dos linfonodos, com ADC baixo."
-   ]}
+   {
+    "grupo": "Colo",
+    "itens": [
+     "Maior dimensão, que define o IB: IB1 ≤ 2 cm, IB2 > 2–4 cm, IB3 > 4 cm.",
+     "Distância do tumor ao orifício interno. Preservação da fertilidade: em geral ≤ 2 cm, distância ≥ 1 cm e doença restrita ao colo.",
+     "Paramétrio: anel estromal hipointenso preservado afasta invasão. Acometimento de toda a espessura do estroma, isolado, não basta; é preciso projeção espiculada ou nodular.",
+     "Vagina: terço inferior já é IIIA. No sagital, a linha na altura do colo vesical separa os dois terços superiores do inferior.",
+     "Hidronefrose, parede pélvica e linfonodos (eixo curto ≥ 10 mm, forma, contorno e sinal)."
+    ]
+   },
+   {
+    "grupo": "Endométrio",
+    "itens": [
+     "Invasão miometrial: ausente, < 50% ou ≥ 50%. Realce subendometrial íntegro na fase precoce afasta invasão, mas só aparece em 10–60% dos casos.",
+     "Estroma cervical: diferenciar invasão (estádio II) de simples protrusão pelo canal, em que a interface permanece lisa.",
+     "Peritônio: implante só na pelve é IIIB2; no abdome, IVB.",
+     "Linfonodo pélvico ou para-aórtico é IIIC; acima dos vasos renais, IVB.",
+     "Sem gadolínio: usar T2 e difusão, com menor confiança para excluir invasão superficial."
+    ]
+   },
+   {
+    "grupo": "Lesão miometrial: sinais a favor de leiomiossarcoma",
+    "itens": [
+     "Margem irregular, T2 acima do músculo esquelético, hipersinal em T1 (hemorragia) e necrose central.",
+     "Difusão com sinal igual ou maior que o do endométrio ou dos linfonodos, com ADC baixo."
+    ]
+   }
   ],
   "armadilhas": [
    "Perda do plano gorduroso com bexiga ou reto não é invasão: é preciso alcançar a mucosa ou a luz.",
@@ -45,5 +78,393 @@
   ],
   "fonte": "Síntese em português de Ninkova RV et al., Eur Radiol 2026;36:8409–8421, artigo aberto (CC BY 4.0).",
   "licenca": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "esgar-cancer-de-reto-2026": {
+  "frase": "No estadiamento inicial do câncer de reto, o laudo passa a localizar o tumor pela transição retossigmoide (sigmoid take-off), a dar a categoria N por paciente com grau de confiança e a abandonar o termo fáscia mesorretal “ameaçada”.",
+  "tabela": {
+   "titulo": "O que mudou em relação a 2018",
+   "colunas": [
+    "Antes",
+    "Agora"
+   ],
+   "linhas": [
+    [
+     "Limite reto × sigmoide",
+     "Sem definição",
+     "Borda inferior do tumor na altura ou abaixo do sigmoid take-off: reto. Acima: sigmoide"
+    ],
+    [
+     "Fáscia mesorretal",
+     "Incluía “ameaçada” (1–2 mm)",
+     "Só comprometida (≤ 1 mm) ou livre. Conta a distância do tumor, da EMVI ou de linfonodo/depósito irregular"
+    ],
+    [
+     "Esfíncter externo",
+     "Sem consenso",
+     "cT4b. Esfíncter interno e espaço interesfincteriano não mudam o cT"
+    ],
+    [
+     "Categoria N",
+     "Linfonodo a linfonodo",
+     "Por paciente: cN0, possivelmente cN+ ou cN+, somando cT, EMVI e número de linfonodos"
+    ],
+    [
+     "Linfonodo lateral",
+     "Sem critério",
+     "Obturador ou ilíaco interno suspeito se ≥ 7 mm no eixo curto"
+    ]
+   ]
+  },
+  "laudo": [
+   {
+    "grupo": "Linfonodo mesorretal suspeito",
+    "itens": [
+     "Eixo curto ≥ 9 mm.",
+     "De 5 a 9 mm, com pelo menos 2 critérios: forma redonda, contorno irregular, sinal heterogêneo.",
+     "Menor que 5 mm, com os 3 critérios.",
+     "Mucinoso, de qualquer tamanho."
+    ]
+   },
+   {
+    "grupo": "Descrever também",
+    "itens": [
+     "Distância da borda inferior à junção anorretal: até 5 cm é distal; acima, médio-alto (77% de concordância, sem consenso formal).",
+     "Relação com a reflexão peritoneal, extensão extramural (≤ 5 mm ou > 5 mm) e EMVI (graus 3 e 4 são positivos).",
+     "Depósitos tumorais e linfonodos laterais à parte, mesmo já contados no N.",
+     "Ilíacos externos e comuns são M. Inguinais também, exceto se o tumor passa da linha denteada."
+    ]
+   },
+   {
+    "grupo": "Protocolo",
+    "itens": [
+     "T2 2D em 3 planos, ≤ 3 mm, resolução no plano < 1 × 1 mm, angulado pelo tumor; em tumor distal, coronal paralelo ao canal anal.",
+     "Difusão com b ≥ 800 e uma sequência de campo amplo até as regiões inguinais. Sem gel retal; contraste não é obrigatório."
+    ]
+   }
+  ],
+  "armadilhas": [
+   "Linfonodo de contorno liso a ≤ 1 mm da fáscia não a compromete, seja qual for o tamanho.",
+   "Invasão anterior acima da reflexão é do peritônio, não da fáscia mesorretal.",
+   "Linfonodo alongado logo atrás da veia ilíaca externa é benigno.",
+   "Difusão não serve para cT, EMVI, fáscia nem para caracterizar linfonodo."
+  ],
+  "limites": [
+   "Consenso de 26 especialistas (corte de 80%). A RM continua imprecisa para linfonodos e não separa com segurança linfonodo de depósito tumoral.",
+   "US endorretal segue preferido para tumor T1."
+  ],
+  "fonte": "Síntese em português de ESGAR Rectal Imaging Guideline Group, parte I, Eur Radiol 2026;36:4592–4607 (CC BY 4.0).",
+  "licenca": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "esgar-cancer-de-reto-2026-2": {
+  "frase": "Depois da neoadjuvância, o laudo deve classificar a resposta em três grupos ligados à conduta, combinando T2, difusão e endoscopia. Se a resposta parece completa ou quase completa, não se dá a categoria ycT.",
+  "tabela": {
+   "titulo": "Classificação da resposta",
+   "colunas": [
+    "Achado na RM",
+    "O que orienta"
+   ],
+   "linhas": [
+    [
+     "Completa",
+     "Fibrose homogênea, sem restrição focal à difusão (parede normalizada em duas camadas também sugere)",
+     "Possível preservação do órgão"
+    ],
+    [
+     "Quase completa",
+     "Fibrose predominantemente homogênea, com ou sem pequenos focos de restrição",
+     "Possível preservação; reavaliar em 6–12 semanas se houver dúvida"
+    ],
+    [
+     "Tumor residual pequeno",
+     "Fibrose heterogênea com sinal intermediário, com ou sem restrição focal",
+     "Possível tratamento local"
+    ],
+    [
+     "Tumor residual grande",
+     "Massa sólida persistente com restrição",
+     "Cirurgia radical; descrever as margens"
+    ]
+   ]
+  },
+  "laudo": [
+   {
+    "grupo": "",
+    "itens": [
+     "Medir altura e extensão incluindo toda a fibrose.",
+     "ycT só se houver tumor residual, como estimativa máxima.",
+     "Fáscia mesorretal: mesmo corte de ≤ 1 mm. Se a gordura reapareceu entre o tumor e a fáscia, ela está livre.",
+     "EMVI: mesma graduação da avaliação inicial; a difusão pode ajudar.",
+     "Linfonodo mesorretal: < 5 mm é ycN0; ≥ 5 mm ou mucinoso é possivelmente ycN+, a correlacionar com a resposta do tumor.",
+     "Linfonodo lateral: não há corte validado; informar o tamanho atual e o anterior.",
+     "Protocolo: difusão obrigatória e microenema recomendado antes do exame."
+    ]
+   }
+  ],
+  "armadilhas": [
+   "Estriações finas que persistem até a fáscia são achado duvidoso, não prova de invasão.",
+   "Degeneração mucinosa em tumor que não era mucinoso não significa má resposta.",
+   "Falso-positivo na difusão: efeito T2, gás, inflamação ou úlcera. Conferir no mapa de ADC.",
+   "mrTRG separa boa de má resposta, mas não identifica resposta completa."
+  ],
+  "limites": [
+   "Tumor mucinoso: sem consenso sobre os critérios (73%), e o risco de tumor residual é maior.",
+   "A imagem costuma atrasar em relação à resposta histológica.",
+   "O documento não cobre o seguimento durante a preservação do órgão."
+  ],
+  "fonte": "Síntese em português de ESGAR Rectal Imaging Guideline Group, parte II, Eur Radiol 2026;36:4608–4621 (CC BY 4.0).",
+  "licenca": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "esur-endometriose-2025": {
+  "frase": "A RM de endometriose deve seguir protocolo com preparo e ser lida por compartimentos (anterior, médio, posterior, laterais e extrapélvico), com vocabulário comum e as medidas de que o cirurgião precisa.",
+  "tabela": {
+   "titulo": "Protocolo",
+   "colunas": [
+    "Recomendação"
+   ],
+   "linhas": [
+    [
+     "Preparo",
+     "Jejum, antiperistáltico, bexiga moderadamente cheia e preparo intestinal (enema ou supositório). Sem data no ciclo"
+    ],
+    [
+     "Obrigatório",
+     "T2 2D sagital e axial, T1 com e sem saturação de gordura (ou Dixon) e uma sequência que mostre os rins"
+    ],
+    [
+     "Opcional",
+     "T2 oblíquo fino ou 3D no plano dos uterossacros; difusão em massa anexial; gadolínio em endometrioma atípico, parede abdominal ou nervos; gel vaginal ou retal"
+    ]
+   ]
+  },
+  "laudo": [
+   {
+    "grupo": "Definições",
+    "itens": [
+     "Superficial: foco hiperintenso em T1 com saturação de gordura na superfície peritoneal, sem doença profunda.",
+     "Endometrioma: cisto > 1 cm. Até 1 cm, microendometrioma.",
+     "Uterossacro: normal até 3 mm; anormal se nódulo ou espiculação em 2 planos ou foco hiperintenso em T1; incerto se visível em um só plano.",
+     "Septo retovaginal: só para nódulo abaixo da reflexão peritoneal."
+    ]
+   },
+   {
+    "grupo": "Medidas por local",
+    "itens": [
+     "Ovário: maior diâmetro, número, lado, presença de tecido sólido e trompa dilatada.",
+     "Bexiga: diâmetro anteroposterior, local e distância ao óstio ureteral.",
+     "Vagina e fundo de saco: diâmetro anteroposterior e/ou craniocaudal.",
+     "Reto: terço acometido, número de nódulos, extensão longitudinal, espessura e distância à borda anal.",
+     "Ureter: diâmetro proximal e distância à junção ureterovesical.",
+     "Paramétrio: lado e relação com ureter, artéria uterina e plexo hipogástrico."
+    ]
+   },
+   {
+    "grupo": "Sempre procurar",
+    "itens": [
+     "Parede abdominal, sigmoide, junção ileocecal e apêndice; adenomiose interna e externa."
+    ]
+   }
+  ],
+  "armadilhas": [
+   "Coágulo no endometrioma pode simular tecido sólido em T2; a ausência de realce resolve.",
+   "Prega tubária não é tecido sólido.",
+   "Nenhuma espessura isolada do uterossacro fecha o diagnóstico."
+  ],
+  "limites": [
+   "Consenso de 20 especialistas; várias recomendações de preparo têm grau de evidência baixo (D).",
+   "Não houve acordo para pesquisar o diafragma de rotina nem sobre critério para o ligamento redondo."
+  ],
+  "fonte": "Síntese em português de Thomassin-Naggara I et al., Eur Radiol 2025;35:7272–7286. Texto completo gratuito no PubMed Central (PMC12559084)."
+ },
+ "esur-endometriose-2025-2": {
+  "frase": "A RM entra quando o US transvaginal é inconclusivo ou negativo em paciente sintomática, antes de cirurgia e na dor que persiste depois dela. O laudo deve ser estruturado e, de preferência, trazer o escore dPEI.",
+  "tabela": {
+   "titulo": "Quando indicar RM",
+   "colunas": [
+    "Posição do painel"
+   ],
+   "linhas": [
+    [
+     "US inconclusivo",
+     "Recomendada (95%)"
+    ],
+    [
+     "US negativo com sintomas",
+     "Recomendada (95%)"
+    ],
+    [
+     "Antes de cirurgia ou intervenção",
+     "Recomendada (90%)"
+    ],
+    [
+     "Sintomas após cirurgia",
+     "Recomendada (90%)"
+    ],
+    [
+     "US transvaginal inviável",
+     "Pode ser o primeiro exame"
+    ],
+    [
+     "Controle do tratamento clínico",
+     "Sem acordo (50%)"
+    ]
+   ]
+  },
+  "laudo": [
+   {
+    "grupo": "Como calcular o dPEI",
+    "itens": [
+     "1 ponto por compartimento com doença profunda: 9 pélvicos e 1 extrapélvico.",
+     "Mais 1 ponto para parede pélvica (compartimento lateral), vagina, trígono vesical ou dilatação ureteral.",
+     "Leve: até 2. Moderada: 3 ou 4. Grave: 5 ou mais.",
+     "O tamanho da lesão não entra na conta."
+    ]
+   },
+   {
+    "grupo": "Por que usar",
+    "itens": [
+     "O escore acompanha tempo cirúrgico, internação e risco de complicações, como disfunção miccional.",
+     "Desenho esquemático das lesões é opcional."
+    ]
+   }
+  ],
+  "armadilhas": [
+   "#Enzian parte da visão cirúrgica: na RM, tem baixa concordância para lesões laterais (B) e não avalia bem a extensão à parede pélvica.",
+   "US é menos preciso para uterossacros e paramétrios; US negativo não encerra a investigação se há sintomas."
+  ],
+  "limites": [
+   "Consenso de 20 especialistas. Entre os 13 que já usavam uma classificação, 11 consideraram o dPEI a mais útil.",
+   "Não há sistema único aceito internacionalmente."
+  ],
+  "fonte": "Síntese em português de Thomassin-Naggara I et al., Eur Radiol 2025;35:7260–7268. Texto completo gratuito no PubMed Central (PMC12559033)."
+ },
+ "esur-cancer-de-ovario-2025": {
+  "frase": "TC de tórax, abdome e pelve é o exame de estadiamento e seguimento do câncer de ovário. O laudo deve mapear a doença por órgão e destacar os sítios que podem impedir a citorredução ótima.",
+  "tabela": {
+   "titulo": "Qual exame",
+   "colunas": [
+    "Quando",
+    "Como"
+   ],
+   "linhas": [
+    [
+     "TC",
+     "Estadiamento, antes da cirurgia de intervalo e seguimento",
+     "Fase portal, reconstruções de 3 mm, tórax incluído, sem preparo nem contraste oral"
+    ],
+    [
+     "RM de abdome e pelve",
+     "Contraste iodado contraindicado, gestante ou dúvida em sítio crítico, serosa e mesentério",
+     "T1, T2, difusão e pós-contraste, com antiespasmódico"
+    ],
+    [
+     "PET-CT com FDG",
+     "Suspeita de IVB, linfonodo duvidoso, suspeita alta com TC negativa ou citorredução secundária",
+     "Não é exame inicial"
+    ]
+   ]
+  },
+  "laudo": [
+   {
+    "grupo": "Sítios que podem impedir a citorredução ótima",
+    "itens": [
+     "Raiz do mesentério, ou mesentério difuso ou multifocal.",
+     "Intestino ou estômago, se a ressecção deixar menos de 1,5 m de delgado.",
+     "Fígado central ou multissegmentar, hilo hepático, cabeça ou corpo do pâncreas e bolsa omental.",
+     "Linfonodos acima das artérias renais e inguinais.",
+     "Parede abdominal, pulmão, pleura e linfonodos torácicos (exceto cardiofrênicos)."
+    ]
+   },
+   {
+    "grupo": "Linfonodo suspeito (eixo curto)",
+    "itens": [
+     "≥ 10 mm em geral.",
+     "≥ 5 mm: cardiofrênico, retrocrural e mamário interno.",
+     "≥ 15 mm: inguinal."
+    ]
+   },
+   {
+    "grupo": "Incluir também",
+    "itens": [
+     "Omento: espessura e padrão. Ascite e derrame pleural: volume.",
+     "Obstrução intestinal, hidronefrose, trombose e embolia pulmonar.",
+     "Variantes vasculares e urinárias, como a posição da veia renal esquerda."
+    ]
+   }
+  ],
+  "armadilhas": [
+   "O corte de 2 cm para implante de difícil ressecção, de 2010, não vale mais.",
+   "PET pode falhar em tumor de células claras, mucinoso e implante pequeno, e dar falso-positivo em endometriose e hidrossalpinge.",
+   "Lembrar de outro primário, como trato gastrointestinal ou pâncreas."
+  ],
+  "limites": [
+   "Consenso de 21 especialistas. Não houve acordo sobre incluir FIGO, PCI, Fagotti ou RECIST no laudo.",
+   "O que é irressecável varia com a equipe; decidir em reunião multidisciplinar.",
+   "Não trata da caracterização da massa anexial (ver O-RADS)."
+  ],
+  "fonte": "Síntese em português de Rizzo S et al., Eur Radiol 2025;35:4029–4039. Texto completo gratuito no PubMed Central (PMC12165971)."
+ },
+ "esgar-esur-psogi-eanm-metastases-peritoneais-2025": {
+  "frase": "Para metástases peritoneais de cólon, reto e ovário, a TC serve à avaliação inicial, mas subestima a doença. A RM com difusão é o método mais preciso para medir a extensão e ajudar a selecionar quem pode ser operado.",
+  "tabela": {
+   "titulo": "Papel de cada exame",
+   "colunas": [
+    "Serve para",
+    "Limite"
+   ],
+   "linhas": [
+    [
+     "TC",
+     "Avaliação inicial, resposta e suspeita de recidiva; exclui cirurgia imediata se a doença é extensa",
+     "Sensibilidade geral de 68%; 11% em lesões < 5 mm em um estudo"
+    ],
+    [
+     "RM com difusão",
+     "Extensão, sítios críticos e PCI; melhor em serosa, mesentério e lesões < 1 cm",
+     "Disponibilidade, preparo e experiência"
+    ],
+    [
+     "PET-CT com FDG",
+     "Doença extraperitoneal não vista antes",
+     "Perde lesão pequena e mucinosa; não basta para o pré-operatório"
+    ]
+   ]
+  },
+  "laudo": [
+   {
+    "grupo": "O que o laudo deve ter",
+    "itens": [
+     "Colorretal: PCI (13 regiões, 0 a 3 cada, total de 0 a 39) e descrição dos sítios críticos.",
+     "Ovário: um escore quantitativo à escolha da equipe e descrição dos sítios críticos."
+    ]
+   },
+   {
+    "grupo": "Roteiro PAUSE",
+    "itens": [
+     "P: tumor primário e PCI.",
+     "A: ascite e parede abdominal.",
+     "U: sítios desfavoráveis.",
+     "S: delgado e mesentério.",
+     "E: doença extraperitoneal."
+    ]
+   },
+   {
+    "grupo": "Protocolo",
+    "itens": [
+     "TC: fase portal, cortes de 1–1,5 mm, reconstruções de 3 mm em mais de um plano; contraste oral muito recomendado, mas pode ser omitido.",
+     "RM em 1,5 ou 3 T: T2 axial ≤ 4 mm, difusão com STIR (b 50 e 1000) e T1 3–5 min após o contraste.",
+     "Antes da RM: 1 L de suco de abacaxi, começando 1–1,5 h antes, e antiperistáltico. Recomendado, não obrigatório."
+    ]
+   }
+  ],
+  "armadilhas": [
+   "Suco de abacaxi: evitar em diabetes e insuficiência renal crônica.",
+   "TC subestima sobretudo no delgado, no mesentério, sob o diafragma e quando há ascite.",
+   "TC subestima o PCI cirúrgico em 12–33% no câncer colorretal."
+  ],
+  "limites": [
+   "Concordância de 85–100%, mas evidência de qualidade baixa a moderada, em geral de centro único.",
+   "Discutir em reunião multidisciplinar com radiologista experiente em peritônio."
+  ],
+  "fonte": "Síntese em português de Vandecaveye V et al., Eur Radiol 2025;35:2712–2722. Texto completo gratuito no PubMed Central (PMC12021955)."
  }
 }
