@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' blob: https://cdn.jsdelivr.net; worker-src blob:; connect-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>Treino de radiografia de tórax com IA · radiorama</title>
+<meta name="description" content="Exercício para estudantes e profissionais de saúde: leia a radiografia de tórax, compare com a IA e registre a sua conclusão.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F6F8;--surface:#FFF;--ink:#122536;--muted:#56697A;--line:#D6DFE6;--c:#0B7285;--warn:#8A5A00;--warn-soft:#FFF4D6;--alert:#B42318;
+  --font:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1A24;--surface:#152532;--ink:#E6EEF3;--muted:#93A6B5;--line:#2B4052;--c:#45B7C7;--warn:#E8B949;--warn-soft:#332810;--alert:#F07167}}
+*,*::before,*::after{box-sizing:inherit}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}.home{display:inline-block;margin:22px 0 6px;color:var(--c);font-weight:700;text-decoration:none}
+h1{font-size:34px;line-height:1.1;margin:8px 0}h2{font-size:23px;line-height:1.2;margin:0 0 8px}p{margin:0 0 12px}.sub,small{color:var(--muted)}
+section{background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:18px;margin:16px 0}
+.regra{background:var(--warn-soft);border-color:transparent}.regra p:last-child{margin:0}
+#zona{border:2px dashed var(--line);border-radius:12px;padding:22px 16px;text-align:center}#zona.on{border-color:var(--c)}
+button,.bt{font:inherit;font-weight:700;min-height:46px;padding:10px 18px;border-radius:10px;border:1.5px solid var(--c);background:var(--c);color:var(--surface);cursor:pointer;display:inline-block}
+button:disabled{opacity:.45;cursor:default}.sec{background:none;color:var(--c)}.lk{background:none;border:0;color:var(--c);padding:4px 0;min-height:36px;text-align:left}
+#arq{position:absolute;opacity:0;width:1px;height:1px}#arq:focus-visible+.bt,button:focus-visible,input:focus-visible,.seg input:focus-visible+span{outline:3px solid var(--c);outline-offset:2px}
+canvas{display:block;width:100%;height:auto;background:#000;border-radius:10px;margin:0 0 12px}
+.aj{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:12px}.aj label{flex:1 1 180px;color:var(--muted);font-size:15px}.aj input{width:100%;accent-color:var(--c)}
+ul.ach{list-style:none;margin:0 0 14px;padding:0}.ach li{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden}.seg label{cursor:pointer}.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg span{display:block;padding:9px 12px;font-size:15px}.seg input:checked+span{background:var(--ink);color:var(--surface);font-weight:700}.seg input:disabled:not(:checked)+span{opacity:.5}
+.ck{display:flex;gap:10px;align-items:flex-start;padding:8px 0;cursor:pointer}.ck input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--c)}
+.cmp{display:flex;flex-direction:column;flex:1 1 220px}.cmp span{font-size:15px;color:var(--muted)}.cmp em{font-style:normal;font-weight:700;color:var(--warn);font-size:15px}.cf{display:flex;flex-direction:column;gap:4px}
+.msg{font-weight:700;color:var(--muted);min-height:1.5em;margin:8px 0 0}#erro{color:var(--alert);font-weight:700}#aviso{background:var(--warn-soft);border-radius:10px;padding:10px 14px}
+textarea{width:100%;min-height:270px;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:12px}
+details summary{cursor:pointer;font-weight:700;padding:6px 0}details ul{padding-left:20px;margin:6px 0}li{margin:0 0 4px}
+footer{margin:28px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:14px}footer a,details a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="/">← todas as ferramentas</a>
+<h1>Treino de tórax com IA</h1>
+<p class="sub">Leia a radiografia primeiro. Depois compare com a IA e registre a sua conclusão.</p>
+
+<section class="regra">
+  <p><b>Ferramenta educacional, para estudantes e profissionais de saúde.</b> A IA erra e deixa passar achados graves. O resultado não é laudo e não serve para decidir conduta.</p>
+  <p>Todo exame precisa ser interpretado por um médico. Se você é paciente, converse com quem pediu o seu exame.</p>
+</section>
+
+<main>
+<section id="p1">
+  <h2>1. Abra a radiografia</h2>
+  <div id="zona"><input type="file" id="arq" accept=".dcm,.dicom,application/dicom,*/*" disabled><label class="bt" for="arq">Escolher arquivo DICOM</label>
+    <p class="sub" style="margin:10px 0 0">ou arraste para cá. Só tórax, incidência frontal, adulto.</p></div>
+  <p style="margin-top:12px"><button type="button" class="sec" id="ex" disabled>Usar caso de exemplo</button></p>
+  <p class="sub" style="margin:0"><b>A imagem não é enviada.</b> Ela é aberta e analisada no seu aparelho e some quando você fecha a página.</p>
+  <p class="msg" id="estado" role="status"></p><p id="erro" role="alert" hidden></p>
+</section>
+
+<section id="p2" hidden>
+  <h2>2. Faça a sua leitura</h2>
+  <p id="aviso" hidden></p>
+  <canvas id="tela" role="img" aria-label="Radiografia aberta"></canvas>
+  <div class="aj"><label>Brilho<input type="range" id="brilho" min="40" max="200" value="100"></label><label>Contraste<input type="range" id="contr" min="50" max="250" value="100"></label></div>
+  <ul class="ach" id="ler"></ul>
+  <label class="ck"><input type="checkbox" id="conf"><span>É radiografia de tórax frontal, de adulto.</span></label>
+  <label class="ck"><input type="checkbox" id="anon"><span>Posso usar esta imagem para estudo, e não há nome do paciente gravado nela.</span></label>
+  <p><button type="button" id="ver" disabled>Comparar com a IA</button> <button type="button" class="sec nova">Trocar imagem</button></p>
+  <p class="msg" id="falta" role="status"></p>
+</section>
+
+<section id="p3" hidden>
+  <h2>3. Compare e conclua</h2>
+  <canvas id="tela2" role="img" aria-label="Radiografia com a região destacada pela IA"></canvas>
+  <p class="sub">“Ver região” mostra onde o modelo se apoiou. É um mapa grosseiro e não delimita lesão.</p>
+  <p id="gab" hidden><b>Caso de exemplo:</b> no banco de dados de origem (NIH), o rótulo é cardiomegalia.</p>
+  <ul class="ach" id="ia"></ul>
+  <label class="ck"><input type="checkbox" id="final"><span>Revi a imagem, e a conclusão é minha, não da IA.</span></label>
+  <p><button type="button" id="validar" disabled>Validar minha conclusão</button></p>
+  <p class="msg" id="falta2" role="status"></p>
+</section>
+
+<section id="p4" hidden>
+  <h2>4. Registro do exercício</h2>
+  <p id="placar"></p>
+  <div id="reg" hidden><textarea id="txt" readonly aria-label="Registro do exercício"></textarea>
+  <p style="margin-top:10px"><button type="button" id="copiar">Copiar registro</button> <button type="button" class="sec nova">Novo caso</button></p></div>
+</section>
+
+<section>
+  <details><summary>O que a IA avalia e o que ela não vê</summary>
+    <ul>
+      <li>Avalia só sete achados: área cardíaca, derrame, consolidação, atelectasia, edema, pneumotórax e opacidade.</li>
+      <li><b>Não avalia nódulo, massa, fratura, mediastino, cateteres ou sondas.</b> “Não sinalizou” não quer dizer exame normal.</li>
+      <li>Trabalha com a imagem reduzida a 224 × 224 pontos: achado pequeno ou sutil, como pneumotórax apical, pode sumir.</li>
+      <li>Não reconhece sozinha que a imagem é inadequada. Perfil, criança ou outra região geram resultado sem valor.</li>
+      <li>A resposta muda com o contraste do arquivo: o mesmo exame, exportado com outro janelamento, pode ter outro resultado.</li>
+      <li>Não foi validada com pacientes brasileiros nem neste site.</li>
+      <li>“Ficou no limite” é o resultado próximo do ponto de corte do modelo. Não mostramos porcentagem porque ela seria confundida com chance de doença.</li>
+    </ul></details>
+  <details><summary>Modelo e créditos</summary>
+    <ul>
+      <li>Modelo: DenseNet-121 do <a href="https://github.com/mlmed/torchxrayvision" target="_blank" rel="noopener">TorchXRayVision</a> (Cohen JP et al.), pesos sob <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, convertidos e compactados para uso no navegador.</li>
+      <li>Caso de exemplo: ChestX-ray14, NIH Clinical Center (Wang X et al., 2017), convertido para DICOM.</li>
+    </ul></details>
+</section>
+</main>
+<footer><p><b>Uso educacional e de apoio.</b> Não substitui o julgamento clínico nem os protocolos da instituição.</p><p>Criado por Dr. Adriano Liguori</p></footer>
+</div>
+<script type="module" src="/torax-ia/app.js"></script>
+</body>
+</html>
