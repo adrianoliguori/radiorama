@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "categorias": [
   "Neurorradiologia",
   "Cabeça e pescoço",
@@ -31,6 +31,32 @@
   "Estudo"
  ],
  "itens": [
+  {
+   "id": "esti-nodulos-pulmonares-no-rastreamento-2026",
+   "titulo": "Lung cancer screening with low-dose CT: definition of positive, indeterminate, and negative screen results. A nodule management recommendation from the European Society of Thoracic Imaging",
+   "sociedade": "ESTI",
+   "revista": "Eur Radiol",
+   "ano": 2026,
+   "tipo": "Recomendações",
+   "categoria": "Tórax",
+   "tema": "Nódulos pulmonares no rastreamento",
+   "url": "https://doi.org/10.1007/s00330-025-11648-4",
+   "resumo": "Define resultados positivos, indeterminados e negativos no rastreamento por TC de baixa dose, com volumetria para avaliar crescimento e medida do componente sólido nos nódulos subsólidos.",
+   "adicionado": "2026-12-23"
+  },
+  {
+   "id": "nodulos-pulmonares-indeterminados-no-cancer-colorretal-2026",
+   "titulo": "The Clinical Relevance of Indeterminate Pulmonary Nodules in Patients Amenable to Local Treatment of Colorectal Liver Metastases",
+   "sociedade": "—",
+   "revista": "Ann Surg Open",
+   "ano": 2026,
+   "tipo": "Estudo",
+   "categoria": "Tórax",
+   "tema": "Nódulos pulmonares indeterminados no câncer colorretal",
+   "url": "https://doi.org/10.1097/AS9.0000000000000677",
+   "resumo": "Em candidatos a tratamento local de metástases hepáticas colorretais, nódulos pulmonares indeterminados se associaram a mais metástases pulmonares, sem diferença significativa de sobrevida; reforça descrevê-los e acompanhá-los.",
+   "adicionado": "2026-12-23"
+  },
   {
    "id": "esmo-tratamento-sistemico-do-cpnpc-metastatico-com-alteracao",
    "titulo": "Updated treatment recommendations for systemic treatment: from the ESMO oncogene-addicted metastatic non-small-cell lung cancer Living Guideline",
@@ -240,6 +266,19 @@
    "adicionado": "2026-12-02"
   },
   {
+   "id": "easl-easd-easo-doenca-hepatica-esteatotica-2024",
+   "titulo": "EASL-EASD-EASO Clinical Practice Guidelines on the management of metabolic dysfunction-associated steatotic liver disease (MASLD)",
+   "sociedade": "EASL, EASD, EASO",
+   "revista": "J Hepatol",
+   "ano": 2024,
+   "tipo": "Diretriz",
+   "categoria": "Fígado e vias biliares",
+   "tema": "Doença hepática esteatótica",
+   "url": "https://doi.org/10.1016/j.jhep.2024.04.031",
+   "resumo": "Adota a nomenclatura MASLD e recomenda que a esteatose vista em imagem leve à avaliação não invasiva de fibrose.",
+   "adicionado": "2026-12-23"
+  },
+  {
    "id": "aasld-easl-aleh-esteatose-hepatica-2023",
    "titulo": "A multisociety Delphi consensus statement on new fatty liver disease nomenclature",
    "sociedade": "AASLD, EASL, ALEH",
@@ -303,6 +342,19 @@
    "url": "https://doi.org/10.1007/s00261-024-04665-2",
    "resumo": "Revisão voltada a radiologistas que resume as mudanças das diretrizes de Kyoto (2024) em relação a Fukuoka e a outras diretrizes, destacando o que descrever na RM: tamanho e crescimento do cisto, nódulo mural, calibre do ducto principal e intervalos de vigilância.",
    "adicionado": "2026-12-18"
+  },
+  {
+   "id": "acg-pancreatite-aguda-2024",
+   "titulo": "American College of Gastroenterology Guidelines: Management of Acute Pancreatitis",
+   "sociedade": "ACG",
+   "revista": "Am J Gastroenterol",
+   "ano": 2024,
+   "tipo": "Diretriz",
+   "categoria": "Pâncreas e papila",
+   "tema": "Pancreatite aguda",
+   "url": "https://doi.org/10.14309/ajg.0000000000002645",
+   "resumo": "Diretriz de diagnóstico e manejo da pancreatite aguda; o diagnóstico combina dor típica, enzimas elevadas e imagem, que deve ser correlacionada com a clínica e as enzimas.",
+   "adicionado": "2026-12-23"
   },
   {
    "id": "american-society-for-gastrointestinal-endoscopy-asge-pancrea",
