@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-22",
  "categorias": [
   "Neurorradiologia",
   "Cabeça e pescoço",
@@ -656,6 +656,32 @@
    "adicionado": "2026-12-11"
   },
   {
+   "id": "aua-sufu-hematuria-microscopica-2025",
+   "titulo": "Updates to Microhematuria: AUA/SUFU Guideline (2025)",
+   "sociedade": "AUA/SUFU",
+   "revista": "J Urol",
+   "ano": 2025,
+   "tipo": "Diretriz",
+   "categoria": "Bexiga e vias urinárias",
+   "tema": "Hematúria microscópica",
+   "url": "https://doi.org/10.1097/JU.0000000000004490",
+   "resumo": "Atualiza a estratificação de risco, a investigação por imagem e o seguimento da micro-hematúria.",
+   "adicionado": "2026-12-22"
+  },
+  {
+   "id": "eau-eanm-estro-esur-isup-siog-rastreamento-diagnostico-e-tra-2",
+   "titulo": "EAU-EANM-ESTRO-ESUR-ISUP-SIOG Guidelines on Prostate Cancer-2026 Update. Part I: Screening, Diagnosis, and Local Treatment with Curative Intent",
+   "sociedade": "EAU, EANM, ESTRO, ESUR, ISUP, SIOG",
+   "revista": "European Urology",
+   "ano": 2026,
+   "tipo": "Diretriz",
+   "categoria": "Próstata",
+   "tema": "Rastreamento, diagnóstico e tratamento local do câncer de próstata",
+   "url": "https://doi.org/10.1016/j.eururo.2026.04.013",
+   "resumo": "Recomenda RM multiparamétrica para evitar biópsias desnecessárias e, quando houver biópsia, combinar amostras dirigidas e regionais; introduz nova classificação de risco EAU em cinco níveis.",
+   "adicionado": "2026-12-22"
+  },
+  {
    "id": "grupo-multidisciplinar-estudo-unicentrico-lesoes-osseas-e-li",
    "titulo": "Evaluating indeterminate bone lesions and lymph nodes on PSMA-PET: a multidisciplinary consensus algorithm and 1-year implementation results",
    "sociedade": "Grupo multidisciplinar (estudo unicêntrico)",
@@ -992,6 +1018,58 @@
    "url": "https://doi.org/10.1007/s11547-026-02279-w",
    "resumo": "Modelo de pedido e de laudo estruturado com descritores consensuais: prolapso, dissinergia, retocele e inércia retal.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "lesao-do-core-muscular-pubalgia-do-atleta-2026",
+   "titulo": "Core Muscle Injury: A Combined Orthopaedic and General Surgery Algorithmic Approach for Diagnosis, Imaging, and Treatment",
+   "sociedade": "—",
+   "revista": "JBJS Rev",
+   "ano": 2026,
+   "tipo": "Revisão",
+   "categoria": "Musculoesquelético",
+   "tema": "Lesão do core muscular / pubalgia do atleta",
+   "url": "https://doi.org/10.2106/JBJS.RVW.26.00097",
+   "resumo": "Propõe algoritmo diagnóstico com RM de pelve com sequências sensíveis a líquido para avaliar a aponeurose reto abdominal-adutor longo, o canal inguinal e a sínfise púbica.",
+   "adicionado": "2026-12-22"
+  },
+  {
+   "id": "esska-ehpa-esma-dor-no-quadril-e-na-virilha-2026",
+   "titulo": "Hip and groin pain in physically active adults with a focus on terminology, clinical examination and imaging: A formal ESSKA-EHPA-ESMA Consensus",
+   "sociedade": "ESSKA, EHPA, ESMA",
+   "revista": "Knee Surg Sports Traumatol Arthrosc",
+   "ano": 2026,
+   "tipo": "Consenso",
+   "categoria": "Musculoesquelético",
+   "tema": "Dor no quadril e na virilha",
+   "url": "https://doi.org/10.1002/ksa.70565",
+   "resumo": "Padroniza a terminologia da dor no quadril e na virilha (relacionada a adutor, iliopsoas, inguinal, púbis ou quadril) e reforça que a imagem deve ser interpretada junto com a história e o exame clínico.",
+   "adicionado": "2026-12-22"
+  },
+  {
+   "id": "acr-lesoes-de-partes-moles-na-rm-2026",
+   "titulo": "Soft Tissue-RADS: An ACR Work-in-Progress Framework for Standardized Reporting of Soft-Tissue Lesions on MRI",
+   "sociedade": "ACR",
+   "revista": "AJR Am J Roentgenol",
+   "ano": 2026,
+   "tipo": "Léxico/RADS",
+   "categoria": "Musculoesquelético",
+   "tema": "Lesões de partes moles na RM",
+   "url": "https://doi.org/10.2214/AJR.25.34013",
+   "resumo": "Proposta do ACR, ainda em desenvolvimento, que categoriza lesões de partes moles na RM de 0 a 6, com fluxogramas diagnósticos e conduta associada a cada categoria.",
+   "adicionado": "2026-12-22"
+  },
+  {
+   "id": "classificacao-da-dor-inguinal-na-rm-2025",
+   "titulo": "Common Mistakes in Groin Pain Classification",
+   "sociedade": "—",
+   "revista": "Semin Musculoskelet Radiol",
+   "ano": 2025,
+   "tipo": "Revisão",
+   "categoria": "Musculoesquelético",
+   "tema": "Classificação da dor inguinal na RM",
+   "url": "https://doi.org/10.1055/s-0044-1800851",
+   "resumo": "Aponta erros comuns na interpretação da RM da dor inguinal relacionada a adutor e púbis, tomando a classificação de Doha como referência.",
+   "adicionado": "2026-12-22"
   },
   {
    "id": "painel-multidisciplinar-medicina-nuclear-e-hematologia-fdg-p",
