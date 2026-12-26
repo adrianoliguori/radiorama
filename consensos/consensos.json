@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-26",
  "categorias": [
   "Neurorradiologia",
   "Cabeça e pescoço",
@@ -552,6 +552,19 @@
    "adicionado": "2026-12-11"
   },
   {
+   "id": "acg-sar-sangramento-gastrointestinal-2024",
+   "titulo": "The Role of Imaging for Gastrointestinal Bleeding: Consensus Recommendations From the American College of Gastroenterology and Society of Abdominal Radiology",
+   "sociedade": "ACG, SAR",
+   "revista": "Am J Gastroenterol",
+   "ano": 2024,
+   "tipo": "Consenso",
+   "categoria": "Intestino delgado e cólon",
+   "tema": "Sangramento gastrointestinal",
+   "url": "https://doi.org/10.14309/ajg.0000000000002631",
+   "resumo": "Padroniza nomenclatura, técnica e indicações dos métodos radiológicos (angio-TC, angiografia, entero-TC/RM, cintilografia) como complemento à endoscopia no sangramento gastrointestinal.",
+   "adicionado": "2026-12-26"
+  },
+  {
    "id": "esgar-cancer-de-reto-2026",
    "titulo": "MRI to guide clinical management of rectal cancer: updated ESGAR consensus recommendations – Part I, primary staging",
    "sociedade": "ESGAR",
@@ -695,6 +708,32 @@
    "adicionado": "2026-12-16"
   },
   {
+   "id": "acr-cancer-de-bexiga-vi-rads-2026",
+   "titulo": "Multiparametric Magnetic Resonance Imaging and Vesical Imaging-Reporting and Data System (VI-RADS) for Bladder Cancer Diagnosis and Staging: A Guide for Clinicians from the American College of Radiology VI-RADS Steering Committee",
+   "sociedade": "ACR",
+   "revista": "Eur Urol",
+   "ano": 2026,
+   "tipo": "Revisão",
+   "categoria": "Bexiga e vias urinárias",
+   "tema": "Câncer de bexiga: VI-RADS",
+   "url": "https://doi.org/10.1016/j.eururo.2025.10.010",
+   "resumo": "Revisa a RM multiparamétrica com VI-RADS para o estadiamento local, distinguindo doença não invasiva de músculo-invasiva, e o nacVI-RADS para resposta à terapia sistêmica.",
+   "adicionado": "2026-12-26"
+  },
+  {
+   "id": "estudo-unicentrico-vi-rads-apos-resseccao-transuretral-2026",
+   "titulo": "VI-RADS Score Performance in the Post-TURBT Setting: Exploring the Need for Modification",
+   "sociedade": "Estudo unicêntrico",
+   "revista": "Eur Urol Oncol",
+   "ano": 2026,
+   "tipo": "Estudo",
+   "categoria": "Bexiga e vias urinárias",
+   "tema": "VI-RADS após ressecção transuretral",
+   "url": "https://doi.org/10.1016/j.euo.2026.05.012",
+   "resumo": "Em estudo unicêntrico, a acurácia da RM após ressecção transuretral foi menor nas primeiras 2 semanas; o escore com difusão dominante teve desempenho numericamente melhor.",
+   "adicionado": "2026-12-26"
+  },
+  {
    "id": "eau-cancer-de-bexiga-musculo-invasivo-e-metastatico-2025",
    "titulo": "European Association of Urology Guidelines on Muscle-invasive and Metastatic Bladder Cancer: Summary of the 2025 Guidelines",
    "sociedade": "EAU",
@@ -810,6 +849,19 @@
    "url": "https://doi.org/10.1007/s00330-024-10795-4",
    "resumo": "Escore de qualidade técnica (T2, difusão e, quando adquirido, DCE) a registrar no laudo de RM de próstata. Calculadora disponível em Classificações e escores.",
    "adicionado": "2026-12-04"
+  },
+  {
+   "id": "acr-dor-pelvica-subaguda-ou-cronica-na-pos-menopausa-2026",
+   "titulo": "ACR Appropriateness Criteria® Postmenopausal Subacute or Chronic Pelvic Pain: Update 2025",
+   "sociedade": "ACR",
+   "revista": "J Am Coll Radiol",
+   "ano": 2026,
+   "tipo": "Diretriz",
+   "categoria": "Pelve feminina",
+   "tema": "Dor pélvica subaguda ou crônica na pós-menopausa",
+   "url": "https://doi.org/10.1016/j.jacr.2026.01.033",
+   "resumo": "Orienta a escolha do método na dor pélvica subaguda ou crônica na pós-menopausa: US inicial, com RM ou TC em casos selecionados; considera alterações pós-cirúrgicas, doença inflamatória pélvica crônica, cistos vaginais e vulvares e congestão venosa pélvica.",
+   "adicionado": "2026-12-26"
   },
   {
    "id": "esgo-cancer-de-colo-uterino-2026",
